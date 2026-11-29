@@ -19,10 +19,14 @@ const playwrightCrawler = new PlaywrightCrawler({
     });
 
     {
-      const href = await page
-        .locator("ul.pagenav li a")
-        .nth(request.userData.isFirstCrawl ? 0 : 4)
+      const paginationLinksLocator = page.locator("ul.pagenav li a");
+
+      let href = await paginationLinksLocator
+        .nth(request.userData.isFirstCrawl ? 0 : 5)
         .getAttribute("href");
+
+      if (!href && !request.userData.isFirstCrawl)
+        href = await paginationLinksLocator.nth(4).getAttribute("href");
 
       if (href)
         await enqueueLinks({
