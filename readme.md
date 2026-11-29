@@ -1,6 +1,6 @@
 ![](https://github.com/tt-ph4t/kqxs/actions/workflows/daily-build.yml/badge.svg "")
 
-> Cập nhật lần cuối: 28/11/2026 (Thứ Bảy)
+> Cập nhật lần cuối: 29/11/2026 (Chủ Nhật)
 
 # Tần suất
 
