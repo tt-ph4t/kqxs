@@ -13,7 +13,15 @@ import {
 } from "./misc.js";
 
 const url = new URL("https://www.minhngoc.net.vn/ket-qua-xo-so");
-const stringify = flow(sortKeys, JSON.stringify);
+
+const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
+  date: (a) =>
+    pipe(
+      a,
+      (a) => sortKeys(a, (a, b) => parseDate(b) - parseDate(a)),
+      JSON.stringify,
+    ),
+});
 
 export default Object.assign(
   async ({ request, page }) => {
@@ -73,7 +81,7 @@ export default Object.assign(
 
       data[displayDate(date, false)] = _data.output;
 
-      writeFileSync(dataPath, stringify(data));
+      writeFileSync(dataPath, stringify.date(data));
 
       writeFileSync(
         path.join(dir, "meta.json"),
