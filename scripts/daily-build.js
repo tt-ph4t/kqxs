@@ -144,8 +144,9 @@ forEachRegion(({ data, meta, dir }) => {
 {
   const formatFrequency = (a, b, unit = "lượt") => {
     const label = `${prettyNum(a)} ${unit}`;
+    const c = a / b;
 
-    if (a && b) return `${label} (${round((a / b) * 100, 1)}%)`;
+    if (a && b) return `${label} (${round(c * 100, c < 0.1 ? 2 : 1)}%)`;
 
     return label;
   };
