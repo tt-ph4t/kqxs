@@ -1,18 +1,17 @@
 import { readFileSync, writeFileSync } from "atomically";
-import { flow, sortKeys } from "es-toolkit";
-import { map, pipe } from "es-toolkit/fp";
+import { flow, mapKeys, mapValues, sortKeys } from "es-toolkit";
+import { castArray } from "es-toolkit/compat";
+import { compact, find, map, pipe } from "es-toolkit/fp";
 import fs from "node:fs";
 import path from "node:path";
 import * as valibot from "valibot";
+import { displayDate, isNorth, parseDate, REGIONS } from "./misc.js";
 import {
+  DATA_NORTH_SCHEMA,
   DATA_SCHEMA,
-  displayDate,
+  LOTTERY_RESULTS_NORTH_SCHEMA,
   LOTTERY_RESULTS_SCHEMA,
-  parseDate,
-  REGION_LABELS,
-} from "./misc.js";
-
-const url = new URL("https://www.minhngoc.net.vn/ket-qua-xo-so");
+} from "./schema.js";
 
 const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
   date: (a) =>
@@ -23,10 +22,40 @@ const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
     ),
 });
 
+const parseData = (data) =>
+  pipe(
+    data,
+    castArray,
+    map((a) =>
+      mapValues(a, (a, b) => {
+        if (b === "prizes")
+          return pipe(
+            a,
+            (a) =>
+              mapKeys(a, (...[, a]) =>
+                pipe(
+                  a,
+                  (a) => a.split(" "),
+                  find((a) => a.includes("giai")),
+                  (a) => a.split("giai")[1],
+                ),
+              ),
+            (a) => mapValues(a, (a) => pipe(a, compact())),
+          );
+
+        return a;
+      }),
+    ),
+  );
+
 export default Object.assign(
   async ({ request, page }) => {
+    const _isNorth = isNorth(request.userData.region);
+
     for (const boxKqxsLocator of await page.locator(".box_kqxs").all()) {
-      const title = await boxKqxsLocator.locator(".top .title").textContent();
+      const title = (
+        await boxKqxsLocator.locator(".top .title").textContent()
+      ).trim();
 
       console.log(title);
 
@@ -51,31 +80,62 @@ export default Object.assign(
         const _data = readFileSync(dataPath);
 
         if (_data.length)
-          data = pipe(_data, JSON.parse, (a) => valibot.parse(DATA_SCHEMA, a));
+          data = pipe(_data, JSON.parse, (a) =>
+            valibot.parse(_isNorth ? DATA_NORTH_SCHEMA : DATA_SCHEMA, a),
+          );
       }
 
-      const _data = valibot.safeParse(
-        LOTTERY_RESULTS_SCHEMA,
-        await boxKqxsLocator.locator("table.rightcl").evaluateAll((a) =>
-          a.map((a) => ({
-            province: a.querySelector("td.tinh").textContent.trim(),
-            provinceCode: a.querySelector("td.matinh").textContent.trim(),
-            prizes: Array.from(a.querySelectorAll("td[class^=giai]")).reduce(
-              (a, b) => {
-                a[b.className.split("giai")[1]] = Array.from(
-                  b.querySelectorAll(".giaiSo"),
-                  (a) => a.getAttribute("data"),
-                )
-                  // https://es-toolkit.dev/fp/reference/compact.html
-                  .filter(Boolean);
+      const _data = _isNorth
+        ? valibot.safeParse(
+            LOTTERY_RESULTS_NORTH_SCHEMA,
+            parseData({
+              ...(await boxKqxsLocator
+                .locator("table.box_kqxs_content")
+                .evaluate((a) => ({
+                  prizes: Array.from(a.querySelectorAll("tr")).reduce(
+                    (a, b) => {
+                      b = b.querySelector("td:nth-of-type(2)");
 
-                return a;
-              },
-              {},
+                      a[b.className] = Array.from(
+                        b.querySelectorAll(".giaiSo"),
+                        (a) => a.getAttribute("data"),
+                      );
+
+                      return a;
+                    },
+                    {},
+                  ),
+                }))),
+              specialPrizeSerialCode: (
+                await boxKqxsLocator.locator(".loaive_content").textContent()
+              ).trim(),
+              province: title // ?
+                .split("KẾT QUẢ XỔ SỐ ")[1]
+                .split(" - ")[0]
+                .trim(),
+            }),
+          )
+        : valibot.safeParse(
+            LOTTERY_RESULTS_SCHEMA,
+            parseData(
+              await boxKqxsLocator.locator("table.rightcl").evaluateAll((a) =>
+                a.map((a) => ({
+                  province: a.querySelector("td.tinh").textContent.trim(),
+                  provinceCode: a.querySelector("td.matinh").textContent.trim(),
+                  prizes: Array.from(
+                    a.querySelectorAll("td[class^=giai]"),
+                  ).reduce((a, b) => {
+                    a[b.className] = Array.from(
+                      b.querySelectorAll(".giaiSo"),
+                      (a) => a.getAttribute("data"),
+                    );
+
+                    return a;
+                  }, {}),
+                })),
+              ),
             ),
-          })),
-        ),
-      );
+          );
 
       if (!_data.success) continue;
 
@@ -86,17 +146,17 @@ export default Object.assign(
       writeFileSync(
         path.join(dir, "meta.json"),
         stringify({
-          title: `Kết quả xổ số ${REGION_LABELS[request.userData.region]} (${date.getFullYear()})`,
+          title: `Kết quả xổ số ${REGIONS[request.userData.region].label} (${date.getFullYear()})`,
         }),
       );
     }
   },
   {
     requests: pipe(
-      REGION_LABELS,
-      Object.keys,
-      map((a) => ({
-        url: `${url}/${a}.html`,
+      REGIONS,
+      Object.entries,
+      map(([a, b]) => ({
+        url: b.url,
         userData: {
           region: a,
         },

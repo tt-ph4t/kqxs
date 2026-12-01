@@ -1,32 +1,39 @@
 import { isString } from "es-toolkit";
 import { map, pipe } from "es-toolkit/fp";
 import _prettyNum from "pretty-num";
-import * as valibot from "valibot";
+
+const northKey = "mien-bac";
+
+export const BASE_URL = "https://www.minhngoc.net.vn";
+
+export const REGIONS = {
+  "mien-nam": {
+    label: "Miền Nam",
+    url: `${BASE_URL}/ket-qua-xo-so/mien-nam.html`,
+  },
+  "mien-trung": {
+    label: "Miền Trung",
+    url: `${BASE_URL}/ket-qua-xo-so/mien-trung.html`,
+  },
+  [northKey]: {
+    label: "Miền Bắc",
+    url: `${BASE_URL}/kqxs/mien-bac.html`,
+  },
+};
+
+export const isNorth = (value) => value === northKey;
 
 export const LOCALE = "vi-VN";
 
-export const PRIZE_ORDER = [8, 7, 6, 5, 4, 3, 2, 1, "db"].map(String);
+export const SPECIAL_PRIZE_KEY = "db";
 
-export const LOTTERY_RESULTS_SCHEMA = valibot.array(
-  valibot.strictObject({
-    province: valibot.pipe(valibot.string(), valibot.minLength(1)),
-    provinceCode: valibot.pipe(valibot.string(), valibot.minLength(1)),
-    prizes: valibot.record(
-      valibot.picklist(PRIZE_ORDER),
-      valibot.array(valibot.pipe(valibot.string(), valibot.minLength(1))),
-    ),
-  }),
+export const PRIZE_ORDER = [8, 7, 6, 5, 4, 3, 2, 1, SPECIAL_PRIZE_KEY].map(
+  String,
 );
 
-export const DATA_SCHEMA = valibot.record(
-  valibot.string(),
-  LOTTERY_RESULTS_SCHEMA,
+export const PRIZE_ORDER_NORTH = [SPECIAL_PRIZE_KEY, 1, 2, 3, 4, 5, 6, 7].map(
+  String,
 );
-
-export const REGION_LABELS = {
-  "mien-nam": "miền Nam",
-  "mien-trung": "miền Trung",
-};
 
 export const prettyNum = (value, ...options) =>
   _prettyNum(value, {

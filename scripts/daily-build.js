@@ -1,15 +1,6 @@
 import { readFileSync, writeFileSync } from "atomically";
 import { PlaywrightCrawler } from "crawlee";
-import {
-  identity,
-  last,
-  mapValues,
-  noop,
-  round,
-  startCase,
-  sum,
-  union,
-} from "es-toolkit";
+import { identity, last, mapValues, noop, round, sum, union } from "es-toolkit";
 import { size } from "es-toolkit/compat";
 import {
   countBy,
@@ -31,19 +22,29 @@ import path from "node:path";
 import * as valibot from "valibot";
 import build from "./_build.js";
 import {
-  DATA_SCHEMA,
   displayDate,
+  isNorth,
   LOCALE,
   parseDate,
   prettyNum,
   PRIZE_ORDER,
-  REGION_LABELS,
+  PRIZE_ORDER_NORTH,
+  REGIONS,
+  SPECIAL_PRIZE_KEY,
 } from "./misc.js";
+import {
+  DATA_NORTH_SCHEMA,
+  DATA_SCHEMA,
+  NON_EMPTY_STRING_SCHEMA,
+} from "./schema.js";
 
 const medals = ["🥇", "🥈", "🥉"];
 
 const prizeLabels = valibot.parse(
-  valibot.record(valibot.picklist(PRIZE_ORDER), valibot.string()),
+  valibot.record(
+    valibot.picklist(union(PRIZE_ORDER, PRIZE_ORDER_NORTH)),
+    NON_EMPTY_STRING_SCHEMA,
+  ),
   {
     8: "Giải tám",
     7: "Giải bảy",
@@ -53,7 +54,7 @@ const prizeLabels = valibot.parse(
     3: "Giải ba",
     2: "Giải nhì",
     1: "Giải nhất",
-    db: "Giải Đặc Biệt",
+    [SPECIAL_PRIZE_KEY]: "Giải Đặc Biệt",
   },
 );
 
@@ -62,14 +63,16 @@ const forEachRegion = (fn = noop) => {
     "**/data.json",
     fg.sync,
     filter((a) =>
-      Object.keys(REGION_LABELS).some((region) => a.startsWith(`${region}/`)),
+      Object.keys(REGIONS).some((region) => a.startsWith(`${region}/`)),
     ),
     forEach((a) => {
       const parsedPath = path.posix.parse(a);
+      const region = pipe(parsedPath.dir, path.dirname);
+      const _isNorth = isNorth(region);
 
       fn({
         data: pipe(a, readFileSync, JSON.parse, (a) =>
-          valibot.parse(DATA_SCHEMA, a),
+          valibot.parse(_isNorth ? DATA_NORTH_SCHEMA : DATA_SCHEMA, a),
         ),
         meta: pipe(
           path.join(parsedPath.dir, "meta.json"),
@@ -77,7 +80,8 @@ const forEachRegion = (fn = noop) => {
           JSON.parse,
         ),
         dir: parsedPath.dir,
-        region: pipe(parsedPath.dir, path.dirname),
+        region,
+        isNorth: _isNorth,
       });
     }),
   );
@@ -91,7 +95,7 @@ const forEachRegion = (fn = noop) => {
   await playwrightCrawler.run(build.requests);
 }
 
-forEachRegion(({ data, meta, dir }) => {
+forEachRegion(({ data, meta, dir, isNorth }) => {
   writeFileSync(
     path.join(dir, "readme.md"),
     json2md([
@@ -118,20 +122,22 @@ forEachRegion(({ data, meta, dir }) => {
                 headers: [
                   displayDate(a),
                   ...b.map(
-                    ({ province, provinceCode }) =>
-                      `${province} (${provinceCode})`,
+                    ({ province, provinceCode, specialPrizeSerialCode }) =>
+                      `${province} (${isNorth ? specialPrizeSerialCode : provinceCode})`,
                   ),
                 ],
-                rows: PRIZE_ORDER.map((prize) => [
-                  prizeLabels[prize],
-                  ...b.map(({ prizes }) =>
-                    pipe(
-                      prizes[prize],
-                      map((a) => `\`${a}\``),
-                      join(" "),
+                rows: (isNorth ? PRIZE_ORDER_NORTH : PRIZE_ORDER).map(
+                  (prize) => [
+                    prizeLabels[prize],
+                    ...b.map(({ prizes }) =>
+                      pipe(
+                        prizes[prize],
+                        map((a) => `\`${a}\``),
+                        join(" "),
+                      ),
                     ),
-                  ),
-                ]),
+                  ],
+                ),
               },
             },
           ]),
@@ -251,7 +257,7 @@ forEachRegion(({ data, meta, dir }) => {
                 const total = pipe(b, Object.values, sum);
 
                 return [
-                  startCase(REGION_LABELS[a]),
+                  REGIONS[a].label,
                   formatFrequency(b.even, total),
                   formatFrequency(b.odd, total),
                   formatFrequency(total, data3_3),
@@ -274,8 +280,7 @@ forEachRegion(({ data, meta, dir }) => {
             ...pipe(
               frequencyByRegion,
               Object.keys,
-              map((a) => REGION_LABELS[a]),
-              map(startCase),
+              map((a) => REGIONS[a].label),
             ),
             "Tổng",
           ],
