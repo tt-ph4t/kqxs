@@ -223,7 +223,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     size,
   );
 
-  const maxRows = Math.min(1e4, rowCount);
+  const maxRows = Math.min(1000, rowCount);
 
   writeFileSync(
     "readme.md",
