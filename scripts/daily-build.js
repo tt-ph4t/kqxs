@@ -22,7 +22,7 @@ import path from "node:path";
 import * as valibot from "valibot";
 import build from "./_build.js";
 import {
-  displayDate,
+  formatDate,
   isNorth,
   LOCALE,
   parseDate,
@@ -38,8 +38,6 @@ import {
   DATA_SCHEMA,
   NON_EMPTY_STRING_SCHEMA,
 } from "./schema.js";
-
-const medals = ["🥇", "🥈", "🥉"];
 
 const prizeLabels = valibot.parse(
   valibot.record(
@@ -123,7 +121,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
             {
               table: {
                 headers: [
-                  displayDate(a),
+                  formatDate(a),
                   ...b.map(
                     isNorth
                       ? ({ province, specialPrizeSerialCode }) =>
@@ -168,6 +166,8 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
   forEachRegion(({ data }) => {
     dates = pipe(data, Object.keys, (a) => union(a, dates));
   });
+
+  dates = dates.sort((a, b) => parseDate(a) - parseDate(b));
 
   const numbersByRegion = {};
 
@@ -235,13 +235,16 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         },
       },
       {
-        blockquote: `Cập nhật lần cuối: ${displayDate()}`,
+        blockquote: `Cập nhật lần cuối: ${formatDate()}`,
       },
       {
         h1: "Tần suất",
       },
       {
-        blockquote: `Thống kê trong ${Duration.fromObject({
+        blockquote: `Thống kê từ ngày ${formatDate(dates[0])} - ${formatDate(last(dates))}`,
+      },
+      {
+        blockquote: `${prettyNum(dates.length)} ngày (${Duration.fromObject({
           days: dates.length,
         })
           .shiftTo("years", "months", "days")
@@ -250,7 +253,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           })
           .toHuman({
             showZeros: false,
-          })}`,
+          })})`,
       },
       {
         table: {
@@ -329,10 +332,6 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                     sensitivity: "base",
                   }),
               ),
-            map(([a, ...rest], index) => [
-              `${medals[index] ?? ""} ${a}`,
-              ...rest,
-            ]),
             take(maxRows),
           ),
         },

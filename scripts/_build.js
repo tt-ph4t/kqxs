@@ -1,52 +1,17 @@
 import { readFileSync, writeFileSync } from "atomically";
-import { flow, mapKeys, mapValues, sortKeys } from "es-toolkit";
+import { mapKeys, mapValues } from "es-toolkit";
 import { castArray } from "es-toolkit/compat";
 import { compact, find, map, pipe } from "es-toolkit/fp";
 import fs from "node:fs";
 import path from "node:path";
 import * as valibot from "valibot";
-import { displayDate, isNorth, parseDate, REGIONS } from "./misc.js";
+import { formatDate, isNorth, parseDate, REGIONS, stringify } from "./misc.js";
 import {
   DATA_NORTH_SCHEMA,
   DATA_SCHEMA,
   LOTTERY_RESULTS_NORTH_SCHEMA,
   LOTTERY_RESULTS_SCHEMA,
 } from "./schema.js";
-
-const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
-  date: (a) =>
-    pipe(
-      a,
-      (a) => sortKeys(a, (a, b) => parseDate(b) - parseDate(a)),
-      JSON.stringify,
-    ),
-});
-
-const parseData = (data) =>
-  pipe(
-    data,
-    castArray,
-    map((a) =>
-      mapValues(a, (a, b) => {
-        if (b === "prizes")
-          return pipe(
-            a,
-            (a) =>
-              mapKeys(a, (...[, a]) =>
-                pipe(
-                  a,
-                  (a) => a.split(" "),
-                  find((a) => a.includes("giai")),
-                  (a) => a.split("giai")[1],
-                ),
-              ),
-            (a) => mapValues(a, (a) => pipe(a, compact())),
-          );
-
-        return a;
-      }),
-    ),
-  );
 
 export default Object.assign(
   async ({ request, page }) => {
@@ -87,10 +52,9 @@ export default Object.assign(
           );
       }
 
-      const _data = _isNorth
-        ? valibot.safeParse(
-            LOTTERY_RESULTS_NORTH_SCHEMA,
-            parseData({
+      const _data = pipe(
+        _isNorth
+          ? {
               ...(await boxKqxsLocator
                 .locator("table.box_kqxs_content")
                 .evaluate((a) => ({
@@ -115,33 +79,58 @@ export default Object.assign(
                 .split("KẾT QUẢ XỔ SỐ ")[1]
                 .split(" - ")[0]
                 .trim(),
-            }),
-          )
-        : valibot.safeParse(
-            LOTTERY_RESULTS_SCHEMA,
-            parseData(
-              await boxKqxsLocator.locator("table.rightcl").evaluateAll((a) =>
-                a.map((a) => ({
-                  province: a.querySelector("td.tinh").textContent.trim(),
-                  provinceCode: a.querySelector("td.matinh").textContent.trim(),
-                  prizes: Array.from(
-                    a.querySelectorAll("td[class^=giai]"),
-                  ).reduce((a, b) => {
-                    a[b.className] = Array.from(
-                      b.querySelectorAll(".giaiSo"),
-                      (a) => a.getAttribute("data"),
-                    );
+            }
+          : await boxKqxsLocator.locator("table.rightcl").evaluateAll((a) =>
+              a.map((a) => ({
+                province: a.querySelector("td.tinh").textContent.trim(),
+                provinceCode: a.querySelector("td.matinh").textContent.trim(),
+                prizes: Array.from(
+                  a.querySelectorAll("td[class^=giai]"),
+                ).reduce((a, b) => {
+                  a[b.className] = Array.from(
+                    b.querySelectorAll(".giaiSo"),
+                    (a) => a.getAttribute("data"),
+                  );
 
-                    return a;
-                  }, {}),
-                })),
-              ),
+                  return a;
+                }, {}),
+              })),
             ),
-          );
+        (a) =>
+          pipe(
+            a,
+            castArray,
+            map((a) =>
+              mapValues(a, (a, b) => {
+                if (b === "prizes")
+                  return pipe(
+                    a,
+                    (a) =>
+                      mapKeys(a, (...[, a]) =>
+                        pipe(
+                          a,
+                          (a) => a.split(" "),
+                          find((a) => a.includes("giai")),
+                          (a) => a.split("giai")[1],
+                        ),
+                      ),
+                    (a) => mapValues(a, (a) => pipe(a, compact())),
+                  );
+
+                return a;
+              }),
+            ),
+          ),
+        (a) =>
+          valibot.safeParse(
+            _isNorth ? LOTTERY_RESULTS_NORTH_SCHEMA : LOTTERY_RESULTS_SCHEMA,
+            a,
+          ),
+      );
 
       if (!_data.success) continue;
 
-      data[displayDate(date, false)] = _data.output;
+      data[formatDate(date, false)] = _data.output;
 
       writeFileSync(dataPath, stringify.date(data));
 

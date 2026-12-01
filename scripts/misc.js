@@ -1,25 +1,31 @@
-import { isString, merge } from "es-toolkit";
-import { map, pipe } from "es-toolkit/fp";
+import { isString, mapValues, merge, sortKeys } from "es-toolkit";
+import { flow, map, pipe } from "es-toolkit/fp";
 import _prettyNum from "pretty-num";
 
 const northKey = "mien-bac";
 
 export const BASE_URL = "https://www.minhngoc.net.vn";
 
-export const REGIONS = {
-  "mien-nam": {
-    label: "Miền Nam",
-    url: `${BASE_URL}/ket-qua-xo-so/mien-nam.html`,
+export const REGIONS = mapValues(
+  {
+    "mien-nam": {
+      label: "Miền Nam",
+      url: `${BASE_URL}/ket-qua-xo-so/mien-nam`,
+    },
+    "mien-trung": {
+      label: "Miền Trung",
+      url: `${BASE_URL}/ket-qua-xo-so/mien-trung`,
+    },
+    [northKey]: {
+      label: "Miền Bắc",
+      url: `${BASE_URL}/kqxs/mien-bac`,
+    },
   },
-  "mien-trung": {
-    label: "Miền Trung",
-    url: `${BASE_URL}/ket-qua-xo-so/mien-trung.html`,
-  },
-  [northKey]: {
-    label: "Miền Bắc",
-    url: `${BASE_URL}/kqxs/mien-bac.html`,
-  },
-};
+  ({ url, ...rest }) => ({
+    url: `${url}.html`,
+    ...rest,
+  }),
+);
 
 export const isNorth = (value) => value === northKey;
 
@@ -41,7 +47,7 @@ export const prettyNum = (value, ...options) =>
     ...options,
   });
 
-export const displayDate = (date = new Date(), weekday = true) => {
+export const formatDate = (date = new Date(), weekday = true) => {
   if (isString(date)) date = parseDate(date);
 
   const _date = `${date.getDate()}/${date.getMonth() + 1}/${date.getFullYear()}`;
@@ -70,3 +76,12 @@ export const withDefaultPlaywrightCrawlerOptions = (options) =>
       },
     },
   });
+
+export const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
+  date: (a) =>
+    pipe(
+      a,
+      (a) => sortKeys(a, (a, b) => parseDate(b) - parseDate(a)),
+      JSON.stringify,
+    ),
+});
