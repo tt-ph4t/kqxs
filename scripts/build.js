@@ -1,5 +1,4 @@
 import { PlaywrightCrawler } from "crawlee";
-import { delay } from "es-toolkit";
 import build from "./_build.js";
 import { withDefaultPlaywrightCrawlerOptions } from "./misc.js";
 
@@ -7,11 +6,6 @@ const playwrightCrawler = new PlaywrightCrawler(
   withDefaultPlaywrightCrawlerOptions({
     maxRequestRetries: Infinity,
     maxConcurrency: 1,
-    preNavigationHooks: [
-      async () => {
-        await delay(1000);
-      },
-    ],
     async requestHandler({ request, page, enqueueLinks }) {
       console.log(request);
 

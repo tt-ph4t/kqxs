@@ -1,4 +1,4 @@
-import { isString, mapValues, merge, sortKeys } from "es-toolkit";
+import { delay, isString, mapValues, merge, sortKeys } from "es-toolkit";
 import { flow, map, pipe } from "es-toolkit/fp";
 import _prettyNum from "pretty-num";
 
@@ -75,6 +75,11 @@ export const withDefaultPlaywrightCrawlerOptions = (options) =>
         args: ["--ignore-certificate-errors"],
       },
     },
+    preNavigationHooks: [
+      async () => {
+        await delay(1000);
+      },
+    ],
   });
 
 export const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
