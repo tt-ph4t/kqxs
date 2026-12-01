@@ -1,35 +1,36 @@
 import * as valibot from "valibot";
 import { PRIZE_ORDER, PRIZE_ORDER_NORTH } from "./misc.js";
 
-export const nonEmptyArraySchema = (schema) =>
-  valibot.pipe(schema, valibot.minLength(1));
+export const nonEmptySchema = (schema) =>
+  valibot.pipe(schema, valibot.nonEmpty(), valibot.minEntries(1));
 
-export const NON_EMPTY_STRING_SCHEMA = valibot.pipe(
-  valibot.string(),
-  valibot.minLength(1),
-);
+export const NON_EMPTY_STRING_SCHEMA = nonEmptySchema(valibot.string());
 
-export const LOTTERY_RESULTS_SCHEMA = nonEmptyArraySchema(
+export const LOTTERY_RESULTS_SCHEMA = nonEmptySchema(
   valibot.array(
     valibot.strictObject({
       province: NON_EMPTY_STRING_SCHEMA,
       provinceCode: NON_EMPTY_STRING_SCHEMA,
-      prizes: valibot.record(
-        valibot.picklist(PRIZE_ORDER),
-        valibot.array(NON_EMPTY_STRING_SCHEMA),
+      prizes: nonEmptySchema(
+        valibot.record(
+          valibot.picklist(PRIZE_ORDER),
+          valibot.array(NON_EMPTY_STRING_SCHEMA),
+        ),
       ),
     }),
   ),
 );
 
-export const LOTTERY_RESULTS_NORTH_SCHEMA = nonEmptyArraySchema(
+export const LOTTERY_RESULTS_NORTH_SCHEMA = nonEmptySchema(
   valibot.array(
     valibot.strictObject({
       province: NON_EMPTY_STRING_SCHEMA,
-      specialPrizeSerialCode: NON_EMPTY_STRING_SCHEMA,
-      prizes: valibot.record(
-        valibot.picklist(PRIZE_ORDER_NORTH),
-        valibot.array(NON_EMPTY_STRING_SCHEMA),
+      specialPrizeSerialCode: valibot.optional(NON_EMPTY_STRING_SCHEMA),
+      prizes: nonEmptySchema(
+        valibot.record(
+          valibot.picklist(PRIZE_ORDER_NORTH),
+          valibot.array(NON_EMPTY_STRING_SCHEMA),
+        ),
       ),
     }),
   ),

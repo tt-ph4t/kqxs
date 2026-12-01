@@ -53,6 +53,8 @@ export default Object.assign(
     const _isNorth = isNorth(request.userData.region);
 
     for (const boxKqxsLocator of await page.locator(".box_kqxs").all()) {
+      const loaiveContentLocator = boxKqxsLocator.locator(".loaive_content");
+
       const title = (
         await boxKqxsLocator.locator(".top .title").textContent()
       ).trim();
@@ -106,9 +108,9 @@ export default Object.assign(
                     {},
                   ),
                 }))),
-              specialPrizeSerialCode: (
-                await boxKqxsLocator.locator(".loaive_content").textContent()
-              ).trim(),
+              specialPrizeSerialCode: (await loaiveContentLocator.count())
+                ? (await loaiveContentLocator.textContent()).trim()
+                : undefined,
               province: title // ?
                 .split("KẾT QUẢ XỔ SỐ ")[1]
                 .split(" - ")[0]

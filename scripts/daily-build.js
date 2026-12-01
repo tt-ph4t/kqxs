@@ -125,8 +125,11 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                 headers: [
                   displayDate(a),
                   ...b.map(
-                    ({ province, provinceCode, specialPrizeSerialCode }) =>
-                      `${province} (${isNorth ? specialPrizeSerialCode : provinceCode})`,
+                    isNorth
+                      ? ({ province, specialPrizeSerialCode }) =>
+                          `${province} ${specialPrizeSerialCode ? `(${specialPrizeSerialCode})` : ""}`
+                      : ({ province, provinceCode }) =>
+                          `${province} (${provinceCode})`,
                   ),
                 ],
                 rows: (isNorth ? PRIZE_ORDER_NORTH : PRIZE_ORDER).map(
