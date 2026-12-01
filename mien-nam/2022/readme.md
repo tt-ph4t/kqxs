@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Nam (2022)
+# Kết quả xổ số Miền Nam (2022)
 
 ## Tháng 12
 

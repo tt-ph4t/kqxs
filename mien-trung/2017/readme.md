@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2017)
+# Kết quả xổ số Miền Trung (2017)
 
 ## Tháng 12
 

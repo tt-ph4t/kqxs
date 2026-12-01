@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Nam (2025)
+# Kết quả xổ số Miền Nam (2025)
 
 ## Tháng 12
 

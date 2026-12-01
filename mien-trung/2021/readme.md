@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2021)
+# Kết quả xổ số Miền Trung (2021)
 
 ## Tháng 12
 

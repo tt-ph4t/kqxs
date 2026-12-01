@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2011)
+# Kết quả xổ số Miền Trung (2011)
 
 ## Tháng 12
 

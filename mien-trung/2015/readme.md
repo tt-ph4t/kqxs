@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2015)
+# Kết quả xổ số Miền Trung (2015)
 
 ## Tháng 12
 

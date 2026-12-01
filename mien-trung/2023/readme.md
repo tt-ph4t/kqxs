@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2023)
+# Kết quả xổ số Miền Trung (2023)
 
 ## Tháng 12
 

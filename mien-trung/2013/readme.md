@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2013)
+# Kết quả xổ số Miền Trung (2013)
 
 ## Tháng 12
 

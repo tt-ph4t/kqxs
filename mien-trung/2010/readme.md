@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2010)
+# Kết quả xổ số Miền Trung (2010)
 
 ## Tháng 12
 

@@ -1,4 +1,4 @@
-# Kết quả xổ số miền Trung (2019)
+# Kết quả xổ số Miền Trung (2019)
 
 ## Tháng 12
 
