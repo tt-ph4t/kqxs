@@ -31,6 +31,7 @@ import {
   PRIZE_ORDER_NORTH,
   REGIONS,
   SPECIAL_PRIZE_KEY,
+  withDefaultPlaywrightCrawlerOptions,
 } from "./misc.js";
 import {
   DATA_NORTH_SCHEMA,
@@ -88,9 +89,11 @@ const forEachRegion = (fn = noop) => {
 };
 
 {
-  const playwrightCrawler = new PlaywrightCrawler({
-    requestHandler: build,
-  });
+  const playwrightCrawler = new PlaywrightCrawler(
+    withDefaultPlaywrightCrawlerOptions({
+      requestHandler: build,
+    }),
+  );
 
   await playwrightCrawler.run(build.requests);
 }

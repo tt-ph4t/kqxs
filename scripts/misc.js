@@ -1,4 +1,4 @@
-import { isString } from "es-toolkit";
+import { isString, merge } from "es-toolkit";
 import { map, pipe } from "es-toolkit/fp";
 import _prettyNum from "pretty-num";
 
@@ -61,3 +61,12 @@ export const parseDate = (value) =>
     map(Number),
     ([date, month, year]) => new Date(year, month - 1, date),
   );
+
+export const withDefaultPlaywrightCrawlerOptions = (options) =>
+  merge(options, {
+    launchContext: {
+      launchOptions: {
+        args: ["--ignore-certificate-errors"],
+      },
+    },
+  });
