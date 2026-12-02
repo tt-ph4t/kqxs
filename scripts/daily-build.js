@@ -6,9 +6,9 @@ import {
   countBy,
   filter,
   flatMapDeep,
+  flattenDeep,
   forEach,
   groupBy,
-  join,
   map,
   pipe,
   take,
@@ -23,6 +23,7 @@ import * as valibot from "valibot";
 import build from "./_build.js";
 import {
   formatDate,
+  inlineCode,
   isNorth,
   LOCALE,
   parseDate,
@@ -133,13 +134,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                 rows: (isNorth ? PRIZE_ORDER_NORTH : PRIZE_ORDER).map(
                   (prize) => [
                     prizeLabels[prize],
-                    ...b.map(({ prizes }) =>
-                      pipe(
-                        prizes[prize],
-                        map((a) => `\`${a}\``),
-                        join(" "),
-                      ),
-                    ),
+                    ...b.map(({ prizes }) => inlineCode(prizes[prize])),
                   ],
                 ),
               },
@@ -179,6 +174,69 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       (a) => [...(numbersByRegion[region] ?? []), ...a],
     );
   });
+
+  let content1;
+
+  {
+    const aaaaaaaaaaaaaaaa = (data, length) => {
+      let max = -Infinity;
+      let keys = [];
+
+      for (const [a, b] of Object.entries(data)) {
+        if (a.length !== length) continue;
+
+        if (b > max) {
+          max = b;
+          keys = [a];
+        } else if (b === max) keys.push(a);
+      }
+
+      return keys;
+    };
+
+    const data = pipe(
+      numbersByRegion,
+      Object.values,
+      flattenDeep(),
+      groupBy(identity),
+      (a) => mapValues(a, size),
+    );
+
+    const totalFrequency = pipe(data, Object.values, sum);
+
+    content1 = json2md([
+      {
+        table: {
+          headers: ["Độ dài", "Các số xuất hiện nhiều nhất", ""],
+          rows: pipe(
+            data,
+            Object.keys,
+            map(size),
+            uniq(),
+            reduce((a, b) => {
+              a[b] = pipe(
+                data,
+                (a) => aaaaaaaaaaaaaaaa(a, b),
+                reduce((a, b) => {
+                  a[b] = data[b];
+
+                  return a;
+                }, {}),
+              );
+
+              return a;
+            }, {}),
+            Object.entries,
+            map(([a, b]) => [
+              a,
+              pipe(b, Object.keys, inlineCode),
+              formatFrequency(Object.values(b)[0], totalFrequency),
+            ]),
+          ),
+        },
+      },
+    ]);
+  }
 
   const frequencyByRegion = mapValues(numbersByRegion, (a) =>
     pipe(a, countBy(identity)),
@@ -241,7 +299,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         h1: "Tần suất",
       },
       {
-        blockquote: `Thống kê từ ngày ${formatDate(dates[0])} - ${formatDate(last(dates))}`,
+        blockquote: `Thống kê từ ngày ${formatDate(dates[0])}`,
       },
       {
         blockquote: `${prettyNum(dates.length)} ngày (${Duration.fromObject({
@@ -282,6 +340,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           ],
         },
       },
+      content1,
       {
         table: {
           headers: [

@@ -1,5 +1,6 @@
 import { delay, isString, mapValues, merge, sortKeys } from "es-toolkit";
-import { flow, map, pipe } from "es-toolkit/fp";
+import { castArray } from "es-toolkit/compat";
+import { flow, join, map, pipe } from "es-toolkit/fp";
 import _prettyNum from "pretty-num";
 
 const northKey = "mien-bac";
@@ -90,3 +91,11 @@ export const stringify = Object.assign(flow(sortKeys, JSON.stringify), {
       JSON.stringify,
     ),
 });
+
+export const inlineCode = (value) =>
+  pipe(
+    value,
+    castArray,
+    map((a) => `\`${a}\``),
+    join(" "),
+  );
