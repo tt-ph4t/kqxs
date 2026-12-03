@@ -114,7 +114,14 @@ export default Object.assign(
                           (a) => a.split("giai")[1],
                         ),
                       ),
-                    (a) => mapValues(a, (a) => pipe(a, compact())),
+                    (a) =>
+                      mapValues(a, (a) =>
+                        pipe(
+                          a,
+                          map((a) => a.trim()),
+                          compact(),
+                        ),
+                      ),
                   );
 
                 return a;

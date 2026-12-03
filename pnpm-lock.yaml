@@ -13,7 +13,7 @@ importers:
         version: 2.1.1
       crawlee:
         specifier: 3.18.2
-        version: 3.18.2(@types/node@26.6.6)(idcac-playwright@0.2.0)(playwright@1.65.1)(supports-color@7.2.0)
+        version: 3.18.2(@types/node@26.6.6)(idcac-playwright@0.2.0)(playwright@1.65.2)(supports-color@7.2.0)
       es-toolkit:
         specifier: 1.53.2
         version: 1.53.2
@@ -27,8 +27,8 @@ importers:
         specifier: 3.7.2
         version: 3.7.2
       playwright:
-        specifier: 1.65.1
-        version: 1.65.1
+        specifier: 1.65.2
+        version: 1.65.2
       pretty-num:
         specifier: 0.6.2
         version: 0.6.2
@@ -979,13 +979,13 @@ packages:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
     engines: {node: '>=8'}
 
-  playwright-core@1.65.1:
-    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
+  playwright-core@1.65.2:
+    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.65.1:
-    resolution: {integrity: sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==}
+  playwright@1.65.2:
+    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -1376,14 +1376,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@crawlee/browser-pool@3.18.2(playwright@1.65.1)(supports-color@7.2.0)':
+  '@crawlee/browser-pool@3.18.2(playwright@1.65.2)(supports-color@7.2.0)':
     dependencies:
       '@apify/log': 2.5.54
       '@apify/timeout': 0.4.14
       '@crawlee/core': 3.18.2(supports-color@7.2.0)
       '@crawlee/types': 3.18.2
       fingerprint-generator: 2.1.90
-      fingerprint-injector: 2.1.90(playwright@1.65.1)
+      fingerprint-injector: 2.1.90(playwright@1.65.2)
       lodash.merge: 4.6.2
       nanoid: 3.3.20
       ow: 0.28.2
@@ -1393,22 +1393,22 @@ snapshots:
       tiny-typed-emitter: 2.1.0
       tslib: 2.9.1
     optionalDependencies:
-      playwright: 1.65.1
+      playwright: 1.65.2
     transitivePeerDependencies:
       - supports-color
 
-  '@crawlee/browser@3.18.2(playwright@1.65.1)(supports-color@7.2.0)':
+  '@crawlee/browser@3.18.2(playwright@1.65.2)(supports-color@7.2.0)':
     dependencies:
       '@apify/timeout': 0.4.14
       '@crawlee/basic': 3.18.2(supports-color@7.2.0)
-      '@crawlee/browser-pool': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
+      '@crawlee/browser-pool': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
       '@crawlee/types': 3.18.2
       '@crawlee/utils': 3.18.2(supports-color@7.2.0)
       ow: 0.28.2
       tslib: 2.9.1
       type-fest: 4.41.0
     optionalDependencies:
-      playwright: 1.65.1
+      playwright: 1.65.2
     transitivePeerDependencies:
       - supports-color
 
@@ -1530,13 +1530,13 @@ snapshots:
       proper-lockfile: 4.1.2
       tslib: 2.9.1
 
-  '@crawlee/playwright@3.18.2(idcac-playwright@0.2.0)(playwright@1.65.1)(supports-color@7.2.0)':
+  '@crawlee/playwright@3.18.2(idcac-playwright@0.2.0)(playwright@1.65.2)(supports-color@7.2.0)':
     dependencies:
       '@apify/datastructures': 2.0.6
       '@apify/log': 2.5.54
       '@apify/timeout': 0.4.14
-      '@crawlee/browser': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
-      '@crawlee/browser-pool': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
+      '@crawlee/browser': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
+      '@crawlee/browser-pool': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
       '@crawlee/core': 3.18.2(supports-color@7.2.0)
       '@crawlee/types': 3.18.2
       '@crawlee/utils': 3.18.2(supports-color@7.2.0)
@@ -1551,17 +1551,17 @@ snapshots:
       type-fest: 4.41.0
     optionalDependencies:
       idcac-playwright: 0.2.0
-      playwright: 1.65.1
+      playwright: 1.65.2
     transitivePeerDependencies:
       - puppeteer
       - supports-color
 
-  '@crawlee/puppeteer@3.18.2(playwright@1.65.1)(supports-color@7.2.0)':
+  '@crawlee/puppeteer@3.18.2(playwright@1.65.2)(supports-color@7.2.0)':
     dependencies:
       '@apify/datastructures': 2.0.6
       '@apify/log': 2.5.54
-      '@crawlee/browser': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
-      '@crawlee/browser-pool': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
+      '@crawlee/browser': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
+      '@crawlee/browser-pool': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
       '@crawlee/types': 3.18.2
       '@crawlee/utils': 3.18.2(supports-color@7.2.0)
       cheerio: 1.0.0-rc.12
@@ -1841,11 +1841,11 @@ snapshots:
 
   content-type@1.0.5: {}
 
-  crawlee@3.18.2(@types/node@26.6.6)(idcac-playwright@0.2.0)(playwright@1.65.1)(supports-color@7.2.0):
+  crawlee@3.18.2(@types/node@26.6.6)(idcac-playwright@0.2.0)(playwright@1.65.2)(supports-color@7.2.0):
     dependencies:
       '@crawlee/basic': 3.18.2(supports-color@7.2.0)
-      '@crawlee/browser': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
-      '@crawlee/browser-pool': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
+      '@crawlee/browser': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
+      '@crawlee/browser-pool': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
       '@crawlee/cheerio': 3.18.2(supports-color@7.2.0)
       '@crawlee/cli': 3.18.2(@types/node@26.6.6)
       '@crawlee/core': 3.18.2(supports-color@7.2.0)
@@ -1853,14 +1853,14 @@ snapshots:
       '@crawlee/jsdom': 3.18.2(supports-color@7.2.0)
       '@crawlee/linkedom': 3.18.2(supports-color@7.2.0)
       '@crawlee/memory-storage': 3.18.2
-      '@crawlee/playwright': 3.18.2(idcac-playwright@0.2.0)(playwright@1.65.1)(supports-color@7.2.0)
-      '@crawlee/puppeteer': 3.18.2(playwright@1.65.1)(supports-color@7.2.0)
+      '@crawlee/playwright': 3.18.2(idcac-playwright@0.2.0)(playwright@1.65.2)(supports-color@7.2.0)
+      '@crawlee/puppeteer': 3.18.2(playwright@1.65.2)(supports-color@7.2.0)
       '@crawlee/utils': 3.18.2(supports-color@7.2.0)
       import-local: 3.2.0
       tslib: 2.9.1
     optionalDependencies:
       idcac-playwright: 0.2.0
-      playwright: 1.65.1
+      playwright: 1.65.2
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
@@ -2040,12 +2040,12 @@ snapshots:
       header-generator: 2.1.90
       tslib: 2.9.1
 
-  fingerprint-injector@2.1.90(playwright@1.65.1):
+  fingerprint-injector@2.1.90(playwright@1.65.2):
     dependencies:
       fingerprint-generator: 2.1.90
       tslib: 2.9.1
     optionalDependencies:
-      playwright: 1.65.1
+      playwright: 1.65.2
 
   form-data-encoder@4.1.0: {}
 
@@ -2460,11 +2460,11 @@ snapshots:
     dependencies:
       find-up: 4.1.0
 
-  playwright-core@1.65.1: {}
+  playwright-core@1.65.2: {}
 
-  playwright@1.65.1:
+  playwright@1.65.2:
     dependencies:
-      playwright-core: 1.65.1
+      playwright-core: 1.65.2
 
   pretty-num@0.6.2:
     dependencies:

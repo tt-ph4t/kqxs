@@ -61,10 +61,10 @@ export const formatDate = (date = new Date(), weekday = true) => {
   return _date;
 };
 
-export const parseDate = (value) =>
+export const parseDate = (value, separator = "/") =>
   pipe(
     value,
-    (a) => a.split("/"),
+    (a) => a.split(separator),
     map(Number),
     ([date, month, year]) => new Date(year, month - 1, date),
   );
