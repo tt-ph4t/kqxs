@@ -17,12 +17,12 @@ import {
 import { reduce } from "es-toolkit/fp/iterator";
 import fg from "fast-glob";
 import json2md from "json2md";
-import { Duration } from "luxon";
 import path from "node:path";
 import * as valibot from "valibot";
 import build from "./_build.js";
 import {
   formatDate,
+  formatDays,
   inlineCode,
   isNorth,
   LOCALE,
@@ -302,16 +302,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         blockquote: `Thống kê từ ngày ${formatDate(dates[0])}`,
       },
       {
-        blockquote: `${prettyNum(dates.length)} ngày (${Duration.fromObject({
-          days: dates.length,
-        })
-          .shiftTo("years", "months", "days")
-          .reconfigure({
-            locale: LOCALE,
-          })
-          .toHuman({
-            showZeros: false,
-          })})`,
+        blockquote: formatDays(dates.length),
       },
       {
         table: {

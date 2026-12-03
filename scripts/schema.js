@@ -6,8 +6,9 @@ export const nonEmptySchema = (schema) =>
 
 export const NON_EMPTY_STRING_SCHEMA = nonEmptySchema(valibot.string());
 
-export const NON_EMPTY_STRING_ARRAY_SCHEMA = nonEmptySchema(
-  valibot.array(NON_EMPTY_STRING_SCHEMA),
+export const PRIZE_NUMBERS_SCHEMA = valibot.pipe(
+  nonEmptySchema(valibot.array(NON_EMPTY_STRING_SCHEMA)),
+  valibot.everyItem((a) => Number.isSafeInteger(+a) && a !== "0"),
 );
 
 export const LOTTERY_RESULTS_SCHEMA = nonEmptySchema(
@@ -16,10 +17,7 @@ export const LOTTERY_RESULTS_SCHEMA = nonEmptySchema(
       province: NON_EMPTY_STRING_SCHEMA,
       provinceCode: NON_EMPTY_STRING_SCHEMA,
       prizes: nonEmptySchema(
-        valibot.record(
-          valibot.picklist(PRIZE_ORDER),
-          NON_EMPTY_STRING_ARRAY_SCHEMA,
-        ),
+        valibot.record(valibot.picklist(PRIZE_ORDER), PRIZE_NUMBERS_SCHEMA),
       ),
     }),
   ),
@@ -33,7 +31,7 @@ export const LOTTERY_RESULTS_NORTH_SCHEMA = nonEmptySchema(
       prizes: nonEmptySchema(
         valibot.record(
           valibot.picklist(PRIZE_ORDER_NORTH),
-          NON_EMPTY_STRING_ARRAY_SCHEMA,
+          PRIZE_NUMBERS_SCHEMA,
         ),
       ),
     }),

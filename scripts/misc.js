@@ -1,6 +1,7 @@
 import { delay, isString, mapValues, merge, sortKeys } from "es-toolkit";
 import { castArray } from "es-toolkit/compat";
 import { flow, join, map, pipe } from "es-toolkit/fp";
+import { Duration } from "luxon";
 import _prettyNum from "pretty-num";
 
 const northKey = "mien-bac";
@@ -99,3 +100,21 @@ export const inlineCode = (value) =>
     map((a) => `\`${a}\``),
     join(" "),
   );
+
+export const formatDays = (days) => {
+  const duration = Duration.fromObject({
+    days,
+  })
+    .shiftTo("years", "months", "days")
+    .reconfigure({
+      locale: LOCALE,
+    });
+
+  return `${prettyNum(days)} ngày${
+    duration.months
+      ? ` (${duration.toHuman({
+          showZeros: false,
+        })})`
+      : ""
+  }`;
+};
