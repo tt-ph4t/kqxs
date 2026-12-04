@@ -196,7 +196,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           headers: [
             name,
             ...pipe(
-              numbersByRegion,
+              frequencyByRegion,
               Object.keys,
               map((a) => REGIONS[a].label),
             ),
@@ -211,7 +211,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               map((a) => [
                 a,
                 ...pipe(
-                  numbersByRegion,
+                  frequencyByRegion,
                   Object.keys,
                   map((region) =>
                     formatFrequency(data[region][a] ?? 0, totalFrequency),
@@ -219,7 +219,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                 ),
                 formatFrequency(
                   pipe(
-                    numbersByRegion,
+                    frequencyByRegion,
                     Object.keys,
                     map((region) => data[region][a] ?? 0),
                     sum,
@@ -232,7 +232,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
             [
               "Tổng",
               ...pipe(
-                numbersByRegion,
+                frequencyByRegion,
                 Object.keys,
                 map((a) => totalFrequencyByRegion[a]),
                 map((a) => formatFrequency(a, totalFrequency)),
@@ -386,6 +386,30 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         (data) =>
           frequencyTable({
             name: "Đầu",
+            data,
+          }),
+      ),
+      pipe(
+        numbersByRegion,
+        (a) => {
+          const key = Symbol();
+
+          return mapValues(a, (a) =>
+            pipe(
+              a,
+              groupBy((a) => ([...a].every((b) => b === a[0]) ? a : key)),
+              (a) => {
+                delete a[key];
+
+                return a;
+              },
+              (a) => mapValues(a, size),
+            ),
+          );
+        },
+        (data) =>
+          frequencyTable({
+            name: "Lặp",
             data,
           }),
       ),
