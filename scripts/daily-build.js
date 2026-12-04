@@ -190,6 +190,8 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       pipe(a, Object.values, sum),
     );
 
+    const _totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
+
     return json2md([
       {
         table: {
@@ -224,7 +226,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                     map((region) => data[region][a] ?? 0),
                     sum,
                   ),
-                  totalFrequency,
+                  _totalFrequency,
                 ),
               ]),
               ...castArray(transformRows),
@@ -235,9 +237,9 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                 frequencyByRegion,
                 Object.keys,
                 map((a) => totalFrequencyByRegion[a]),
-                map((a) => formatFrequency(a, totalFrequency)),
+                map((a) => formatFrequency(a, _totalFrequency)),
               ),
-              formatFrequency(totalFrequency),
+              formatFrequency(_totalFrequency),
             ],
           ],
         },
@@ -391,6 +393,22 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       ),
       pipe(
         numbersByRegion,
+        (a) =>
+          mapValues(a, (a) =>
+            pipe(
+              a,
+              groupBy((a) => last(a)),
+              (a) => mapValues(a, size),
+            ),
+          ),
+        (data) =>
+          frequencyTable({
+            name: "Đuôi",
+            data,
+          }),
+      ),
+      pipe(
+        numbersByRegion,
         (a) => {
           const key = Symbol();
 
@@ -410,22 +428,6 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         (data) =>
           frequencyTable({
             name: "Lặp",
-            data,
-          }),
-      ),
-      pipe(
-        numbersByRegion,
-        (a) =>
-          mapValues(a, (a) =>
-            pipe(
-              a,
-              groupBy((a) => last(a)),
-              (a) => mapValues(a, size),
-            ),
-          ),
-        (data) =>
-          frequencyTable({
-            name: "Đuôi",
             data,
           }),
       ),
