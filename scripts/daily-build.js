@@ -242,36 +242,74 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     pipe(a, countBy(identity)),
   );
 
-  const data3_1 = mapValues(numbersByRegion, (a) =>
-    pipe(
-      a,
-      groupBy((a) => (a % 2 ? "odd" : "even")),
-      (a) => mapValues(a, size),
-    ),
-  );
-
-  const data3_2 = pipe(
-    data3_1,
-    Object.values,
-    reduce(
-      (a, b) => ({
-        even: a.even + b.even,
-        odd: a.odd + b.odd,
-      }),
-      {
-        even: 0,
-        odd: 0,
-      },
-    ),
-  );
-
-  const data3_3 = sum(Object.values(data3_2));
-
   const totalFrequencyByRegion = mapValues(frequencyByRegion, (a) =>
     pipe(a, Object.values, sum),
   );
 
   const totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
+
+  const aaaaaaaaaaa = (name = "", data) => {
+    const totalFrequencyByRegion = mapValues(data, (a) =>
+      pipe(a, Object.values, sum),
+    );
+
+    return json2md([
+      {
+        table: {
+          headers: [
+            "",
+            name,
+            ...pipe(
+              numbersByRegion,
+              Object.keys,
+              map((a) => REGIONS[a].label),
+            ),
+            "Tổng",
+          ],
+          rows: [
+            ...pipe(
+              data,
+              Object.values,
+              flatMapDeep(Object.keys),
+              uniq(),
+              map((a) => {
+                const _totalFrequencyByRegion = pipe(
+                  numbersByRegion,
+                  Object.keys,
+                  map((region) => data[region][a]),
+                  sum,
+                );
+
+                return [
+                  "",
+                  a,
+                  ...pipe(
+                    numbersByRegion,
+                    Object.keys,
+                    map((region) =>
+                      formatFrequency(data[region][a], _totalFrequencyByRegion),
+                    ),
+                  ),
+                  formatFrequency(_totalFrequencyByRegion, totalFrequency),
+                ];
+              }),
+            ),
+            [
+              "Tổng",
+              "",
+              ...pipe(
+                numbersByRegion,
+                Object.keys,
+                map((a) => totalFrequencyByRegion[a]),
+                map((a) => formatFrequency(a, totalFrequency)),
+              ),
+              formatFrequency(totalFrequency),
+            ],
+          ],
+        },
+      },
+    ]);
+  };
 
   const rowCount = pipe(
     frequencyByRegion,
@@ -304,34 +342,43 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       {
         blockquote: formatDays(dates.length),
       },
-      {
-        table: {
-          headers: ["", "Chẵn", "Lẻ", "Tổng"],
-          rows: [
-            ...pipe(
-              data3_1,
-              Object.entries,
-              map(([a, b]) => {
-                const total = pipe(b, Object.values, sum);
-
-                return [
-                  REGIONS[a].label,
-                  formatFrequency(b.even, total),
-                  formatFrequency(b.odd, total),
-                  formatFrequency(total, data3_3),
-                ];
-              }),
-            ),
-            [
-              "Tổng",
-              formatFrequency(data3_2.even, data3_3),
-              formatFrequency(data3_2.odd, data3_3),
-              formatFrequency(data3_3),
-            ],
-          ],
-        },
-      },
       content1,
+      pipe(
+        numbersByRegion,
+        (a) =>
+          mapValues(a, (a) =>
+            pipe(
+              a,
+              groupBy((a) => (a % 2 ? "Lẻ" : "Chẵn")),
+              (a) => mapValues(a, size),
+            ),
+          ),
+        (a) => aaaaaaaaaaa(undefined, a),
+      ),
+      pipe(
+        numbersByRegion,
+        (a) =>
+          mapValues(a, (a) =>
+            pipe(
+              a,
+              groupBy(([a]) => a),
+              (a) => mapValues(a, size),
+            ),
+          ),
+        (a) => aaaaaaaaaaa("Đầu", a),
+      ),
+      pipe(
+        numbersByRegion,
+        (a) =>
+          mapValues(a, (a) =>
+            pipe(
+              a,
+              groupBy((a) => last(a)),
+              (a) => mapValues(a, size),
+            ),
+          ),
+        (a) => aaaaaaaaaaa("Đuôi", a),
+      ),
       {
         table: {
           headers: [
