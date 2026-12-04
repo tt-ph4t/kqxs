@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from "atomically";
 import { PlaywrightCrawler } from "crawlee";
 import { identity, last, mapValues, noop, round, sum, union } from "es-toolkit";
-import { size } from "es-toolkit/compat";
+import { castArray, size } from "es-toolkit/compat";
 import {
   countBy,
   filter,
@@ -151,7 +151,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     const label = `${prettyNum(a)} ${unit}`;
     const c = a / b;
 
-    if (a && b) return `${label} (${round(c * 100, c < 0.1 ? 4 : 1)}%)`;
+    if (a && b) return `${label} (${round(c * 100, c < 0.01 ? 4 : 1)}%)`;
 
     return label;
   };
@@ -174,6 +174,76 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       (a) => [...(numbersByRegion[region] ?? []), ...a],
     );
   });
+
+  const frequencyByRegion = mapValues(numbersByRegion, (a) =>
+    pipe(a, countBy(identity)),
+  );
+
+  const totalFrequencyByRegion = mapValues(frequencyByRegion, (a) =>
+    pipe(a, Object.values, sum),
+  );
+
+  const totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
+
+  const frequencyTable = ({ name = "", data, transformRows = [identity] }) => {
+    const totalFrequencyByRegion = mapValues(data, (a) =>
+      pipe(a, Object.values, sum),
+    );
+
+    return json2md([
+      {
+        table: {
+          headers: [
+            name,
+            ...pipe(
+              numbersByRegion,
+              Object.keys,
+              map((a) => REGIONS[a].label),
+            ),
+            "Tổng",
+          ],
+          rows: [
+            ...pipe(
+              data,
+              Object.values,
+              flatMapDeep(Object.keys),
+              uniq(),
+              map((a) => [
+                a,
+                ...pipe(
+                  numbersByRegion,
+                  Object.keys,
+                  map((region) =>
+                    formatFrequency(data[region][a] ?? 0, totalFrequency),
+                  ),
+                ),
+                formatFrequency(
+                  pipe(
+                    numbersByRegion,
+                    Object.keys,
+                    map((region) => data[region][a] ?? 0),
+                    sum,
+                  ),
+                  totalFrequency,
+                ),
+              ]),
+              ...castArray(transformRows),
+            ),
+            [
+              "Tổng",
+              ...pipe(
+                numbersByRegion,
+                Object.keys,
+                map((a) => totalFrequencyByRegion[a]),
+                map((a) => formatFrequency(a, totalFrequency)),
+              ),
+              formatFrequency(totalFrequency),
+            ],
+          ],
+        },
+      },
+    ]);
+  };
 
   let content1;
 
@@ -202,12 +272,10 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       (a) => mapValues(a, size),
     );
 
-    const totalFrequency = pipe(data, Object.values, sum);
-
     content1 = json2md([
       {
         table: {
-          headers: ["Độ dài", "Các số xuất hiện nhiều nhất", ""],
+          headers: ["Độ dài", "Các số xuất hiện nhiều nhất"],
           rows: pipe(
             data,
             Object.keys,
@@ -227,99 +295,46 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               return a;
             }, {}),
             Object.entries,
-            map(([a, b]) => [
-              a,
-              pipe(b, Object.keys, inlineCode),
-              formatFrequency(Object.values(b)[0], totalFrequency),
-            ]),
+            map(([a, b]) => [a, pipe(b, Object.keys, inlineCode)]),
           ),
         },
       },
     ]);
   }
 
-  const frequencyByRegion = mapValues(numbersByRegion, (a) =>
-    pipe(a, countBy(identity)),
-  );
+  let content2;
 
-  const totalFrequencyByRegion = mapValues(frequencyByRegion, (a) =>
-    pipe(a, Object.values, sum),
-  );
-
-  const totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
-
-  const aaaaaaaaaaa = (name = "", data) => {
-    const totalFrequencyByRegion = mapValues(data, (a) =>
-      pipe(a, Object.values, sum),
+  {
+    const rowCount = pipe(
+      frequencyByRegion,
+      Object.values,
+      flatMapDeep(Object.keys),
+      uniq(),
+      size,
     );
 
-    return json2md([
-      {
-        table: {
-          headers: [
-            "",
-            name,
-            ...pipe(
-              numbersByRegion,
-              Object.keys,
-              map((a) => REGIONS[a].label),
-            ),
-            "Tổng",
-          ],
-          rows: [
-            ...pipe(
-              data,
-              Object.values,
-              flatMapDeep(Object.keys),
-              uniq(),
-              map((a) => {
-                const _totalFrequencyByRegion = pipe(
-                  numbersByRegion,
-                  Object.keys,
-                  map((region) => data[region][a]),
-                  sum,
-                );
+    const maxRows = Math.min(1000, rowCount);
 
-                return [
-                  "",
-                  a,
-                  ...pipe(
-                    numbersByRegion,
-                    Object.keys,
-                    map((region) =>
-                      formatFrequency(data[region][a], _totalFrequencyByRegion),
-                    ),
-                  ),
-                  formatFrequency(_totalFrequencyByRegion, totalFrequency),
-                ];
+    content2 = frequencyTable({
+      name: `${prettyNum(maxRows)}/${prettyNum(rowCount)} số`,
+      data: frequencyByRegion,
+      transformRows: [
+        (a) =>
+          a.sort(
+            (a, b) =>
+              last(b).localeCompare(last(a), LOCALE, {
+                numeric: true,
+                sensitivity: "base",
+              }) ||
+              a[0].localeCompare(b[0], LOCALE, {
+                numeric: true,
+                sensitivity: "base",
               }),
-            ),
-            [
-              "Tổng",
-              "",
-              ...pipe(
-                numbersByRegion,
-                Object.keys,
-                map((a) => totalFrequencyByRegion[a]),
-                map((a) => formatFrequency(a, totalFrequency)),
-              ),
-              formatFrequency(totalFrequency),
-            ],
-          ],
-        },
-      },
-    ]);
-  };
-
-  const rowCount = pipe(
-    frequencyByRegion,
-    Object.values,
-    flatMapDeep(Object.keys),
-    uniq(),
-    size,
-  );
-
-  const maxRows = Math.min(1000, rowCount);
+          ),
+        take(maxRows),
+      ],
+    });
+  }
 
   writeFileSync(
     "readme.md",
@@ -353,7 +368,10 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               (a) => mapValues(a, size),
             ),
           ),
-        (a) => aaaaaaaaaaa(undefined, a),
+        (data) =>
+          frequencyTable({
+            data,
+          }),
       ),
       pipe(
         numbersByRegion,
@@ -365,7 +383,11 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               (a) => mapValues(a, size),
             ),
           ),
-        (a) => aaaaaaaaaaa("Đầu", a),
+        (data) =>
+          frequencyTable({
+            name: "Đầu",
+            data,
+          }),
       ),
       pipe(
         numbersByRegion,
@@ -377,62 +399,13 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               (a) => mapValues(a, size),
             ),
           ),
-        (a) => aaaaaaaaaaa("Đuôi", a),
+        (data) =>
+          frequencyTable({
+            name: "Đuôi",
+            data,
+          }),
       ),
-      {
-        table: {
-          headers: [
-            `${prettyNum(maxRows)}/${prettyNum(rowCount)} số`,
-            ...pipe(
-              frequencyByRegion,
-              Object.keys,
-              map((a) => REGIONS[a].label),
-            ),
-            "Tổng",
-          ],
-          rows: pipe(
-            frequencyByRegion,
-            Object.values,
-            map(Object.keys),
-            (a) => union(...a),
-            map((a) => [
-              a,
-              ...pipe(
-                frequencyByRegion,
-                Object.keys,
-                map((b) =>
-                  formatFrequency(
-                    frequencyByRegion[b][a] ?? 0,
-                    totalFrequencyByRegion[b],
-                  ),
-                ),
-              ),
-              formatFrequency(
-                pipe(
-                  frequencyByRegion,
-                  Object.keys,
-                  map((b) => frequencyByRegion[b][a] ?? 0),
-                  sum,
-                ),
-                totalFrequency,
-              ),
-            ]),
-            (a) =>
-              a.sort(
-                (a, b) =>
-                  last(b).localeCompare(last(a), LOCALE, {
-                    numeric: true,
-                    sensitivity: "base",
-                  }) ||
-                  a[0].localeCompare(b[0], LOCALE, {
-                    numeric: true,
-                    sensitivity: "base",
-                  }),
-              ),
-            take(maxRows),
-          ),
-        },
-      },
+      content2,
     ]),
   );
 }
