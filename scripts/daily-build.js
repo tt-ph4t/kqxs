@@ -370,10 +370,10 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
             (a) => mapValues(a, size),
           );
         }),
-      (data) =>
+      (a) =>
         frequencyTable({
           name: formatDate(date),
-          data,
+          data: a,
           rows: (a) => a.sort(([a], [b]) => data.indexOf(a) - data.indexOf(b)),
         }),
     );
