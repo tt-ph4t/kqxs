@@ -185,7 +185,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
 
   const totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
 
-  const frequencyTable = ({ name = "", data, transformRows = [identity] }) => {
+  const frequencyTable = ({ name = "", data, rows = [identity] }) => {
     const totalFrequencyByRegion = mapValues(data, (a) =>
       pipe(a, Object.values, sum),
     );
@@ -229,7 +229,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
                   _totalFrequency,
                 ),
               ]),
-              ...castArray(transformRows),
+              ...castArray(rows),
             ),
             [
               "Tổng",
@@ -320,7 +320,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     content2 = frequencyTable({
       name: `${prettyNum(maxRows)}/${prettyNum(rowCount)} số`,
       data: frequencyByRegion,
-      transformRows: [
+      rows: [
         (a) =>
           a.sort(
             (a, b) =>
@@ -336,6 +336,47 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         take(maxRows),
       ],
     });
+  }
+
+  let content3;
+
+  {
+    const date = new Date();
+
+    const data = pipe(
+      [date.getDate(), date.getMonth() + 1, date.getFullYear()],
+      map((a) => (a < 10 ? `0${a}` : a)),
+      map(String),
+    );
+
+    content3 = pipe(
+      numbersByRegion,
+      (a) =>
+        mapValues(a, (a) => {
+          const key = Symbol();
+
+          return pipe(
+            a,
+            groupBy((a) => {
+              if (data.includes(a)) return a;
+
+              return key;
+            }),
+            (a) => {
+              delete a[key];
+
+              return a;
+            },
+            (a) => mapValues(a, size),
+          );
+        }),
+      (data) =>
+        frequencyTable({
+          name: formatDate(date),
+          data,
+          rows: (a) => a.sort(([a], [b]) => data.indexOf(a) - data.indexOf(b)),
+        }),
+    );
   }
 
   writeFileSync(
@@ -375,6 +416,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
             data,
           }),
       ),
+      content3,
       pipe(
         numbersByRegion,
         (a) =>
