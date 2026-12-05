@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from "atomically";
 import { PlaywrightCrawler } from "crawlee";
-import { identity, last, mapValues, noop, round, sum, union } from "es-toolkit";
+import { identity, last, mapValues, noop, round, sum } from "es-toolkit";
 import { castArray, size } from "es-toolkit/compat";
 import {
   countBy,
@@ -12,6 +12,7 @@ import {
   map,
   pipe,
   take,
+  union,
   uniq,
 } from "es-toolkit/fp";
 import { reduce } from "es-toolkit/fp/iterator";
@@ -37,13 +38,15 @@ import {
 import {
   DATA_NORTH_SCHEMA,
   DATA_SCHEMA,
-  NON_EMPTY_STRING_SCHEMA,
+  NON_EMPTY_TRIMMED_STRING_SCHEMA,
 } from "./schema.js";
+
+const now = new Date();
 
 const prizeLabels = valibot.parse(
   valibot.record(
-    valibot.picklist(union(PRIZE_ORDER, PRIZE_ORDER_NORTH)),
-    NON_EMPTY_STRING_SCHEMA,
+    pipe(PRIZE_ORDER, union(PRIZE_ORDER_NORTH), valibot.picklist),
+    NON_EMPTY_TRIMMED_STRING_SCHEMA,
   ),
   {
     8: "Giải tám",
@@ -147,7 +150,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
 });
 
 {
-  const formatFrequency = (a, b, unit = "lượt") => {
+  const frequencyLabel = (a, b, unit = "lượt") => {
     const label = `${prettyNum(a)} ${unit}`;
     const c = a / b;
 
@@ -158,11 +161,13 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
 
   let dates = [];
 
-  forEachRegion(({ data }) => {
-    dates = pipe(data, Object.keys, (a) => union(a, dates));
-  });
+  {
+    forEachRegion(({ data }) => {
+      dates = pipe(data, Object.keys, union(dates));
+    });
 
-  dates = dates.sort((a, b) => parseDate(a) - parseDate(b));
+    dates = dates.sort((a, b) => parseDate(a) - parseDate(b));
+  }
 
   const numbersByRegion = {};
 
@@ -179,11 +184,11 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     pipe(a, countBy(identity)),
   );
 
-  const totalFrequencyByRegion = mapValues(frequencyByRegion, (a) =>
-    pipe(a, Object.values, sum),
+  const totalFrequency = pipe(
+    mapValues(frequencyByRegion, (a) => pipe(a, Object.values, sum)),
+    Object.values,
+    sum,
   );
-
-  const totalFrequency = pipe(totalFrequencyByRegion, Object.values, sum);
 
   const frequencyTable = ({ name = "", data, rows = [identity] }) => {
     const totalFrequencyByRegion = mapValues(data, (a) =>
@@ -198,7 +203,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           headers: [
             name,
             ...pipe(
-              frequencyByRegion,
+              data,
               Object.keys,
               map((a) => REGIONS[a].label),
             ),
@@ -210,36 +215,30 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               Object.values,
               flatMapDeep(Object.keys),
               uniq(),
-              map((a) => [
-                a,
-                ...pipe(
-                  frequencyByRegion,
-                  Object.keys,
-                  map((region) =>
-                    formatFrequency(data[region][a] ?? 0, totalFrequency),
-                  ),
-                ),
-                formatFrequency(
-                  pipe(
-                    frequencyByRegion,
-                    Object.keys,
-                    map((region) => data[region][a] ?? 0),
-                    sum,
-                  ),
-                  _totalFrequency,
-                ),
-              ]),
+              map((a) => {
+                const _data = pipe(
+                  data,
+                  Object.values,
+                  map(({ [a]: b }) => b ?? 0),
+                );
+
+                return [
+                  a,
+                  ..._data.map((a) => frequencyLabel(a, totalFrequency)),
+                  frequencyLabel(sum(_data), _totalFrequency),
+                ];
+              }),
               ...castArray(rows),
             ),
             [
               "Tổng",
               ...pipe(
-                frequencyByRegion,
+                data,
                 Object.keys,
                 map((a) => totalFrequencyByRegion[a]),
-                map((a) => formatFrequency(a, _totalFrequency)),
+                map((a) => frequencyLabel(a, _totalFrequency)),
               ),
-              formatFrequency(_totalFrequency),
+              frequencyLabel(_totalFrequency),
             ],
           ],
         },
@@ -341,10 +340,8 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
   let content3;
 
   {
-    const date = new Date();
-
     const data = pipe(
-      [date.getDate(), date.getMonth() + 1, date.getFullYear()],
+      [now.getDate(), now.getMonth() + 1, now.getFullYear()],
       map((a) => (a < 10 ? `0${a}` : a)),
       map(String),
     );
@@ -372,7 +369,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         }),
       (a) =>
         frequencyTable({
-          name: formatDate(date),
+          name: formatDate(now),
           data: a,
           rows: (a) => a.sort(([a], [b]) => data.indexOf(a) - data.indexOf(b)),
         }),
@@ -389,7 +386,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         },
       },
       {
-        blockquote: `Cập nhật lần cuối: ${formatDate()}`,
+        blockquote: `Cập nhật lần cuối: ${formatDate(now)}`,
       },
       {
         h1: "Tần suất",
