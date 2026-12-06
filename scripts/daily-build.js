@@ -179,7 +179,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
     const label = `${prettyNum(a)} ${unit}`;
     const c = a / b;
 
-    if (a && b) return `${label} (${round(c * 100, c < 0.01 ? 4 : 1)}%)`;
+    if (0 && a && b) return `${label} (${round(c * 100, c < 0.01 ? 4 : 1)}%)`;
 
     return label;
   };
