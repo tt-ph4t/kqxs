@@ -90,15 +90,40 @@ const forEachRegion = (fn = noop) => {
   );
 };
 
-{
-  const playwrightCrawler = new PlaywrightCrawler(
-    withDefaultPlaywrightCrawlerOptions({
-      requestHandler: build,
-    }),
-  );
+await new PlaywrightCrawler(
+  withDefaultPlaywrightCrawlerOptions({
+    async requestHandler({ request, page, enqueueLinks }) {
+      await build({
+        request,
+        page,
+      });
 
-  await playwrightCrawler.run(build.requests);
-}
+      if (request.userData.isFirstCrawl) {
+        const href = await page
+          .locator(build.paginationLinksSelector)
+          .nth(3)
+          .getAttribute("href");
+
+        if (href)
+          await enqueueLinks({
+            urls: [href],
+            userData: {
+              ...request.userData,
+              isFirstCrawl: false,
+            },
+          });
+      }
+    },
+  }),
+).run(
+  build.requests.map(({ userData, ...rest }) => ({
+    userData: {
+      ...userData,
+      isFirstCrawl: true,
+    },
+    ...rest,
+  })),
+);
 
 forEachRegion(({ data, meta, dir, isNorth }) => {
   writeFileSync(

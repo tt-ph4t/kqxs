@@ -150,6 +150,7 @@ export default Object.assign(
     }
   },
   {
+    paginationLinksSelector: "ul.pagenav li a",
     requests: pipe(
       REGIONS,
       Object.entries,

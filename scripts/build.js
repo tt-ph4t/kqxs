@@ -2,7 +2,7 @@ import { PlaywrightCrawler } from "crawlee";
 import build from "./_build.js";
 import { withDefaultPlaywrightCrawlerOptions } from "./misc.js";
 
-const playwrightCrawler = new PlaywrightCrawler(
+await new PlaywrightCrawler(
   withDefaultPlaywrightCrawlerOptions({
     maxRequestRetries: Infinity,
     maxConcurrency: 1,
@@ -15,7 +15,9 @@ const playwrightCrawler = new PlaywrightCrawler(
       });
 
       {
-        const paginationLinksLocator = page.locator("ul.pagenav li a");
+        const paginationLinksLocator = page.locator(
+          build.paginationLinksSelector,
+        );
 
         let href = await paginationLinksLocator
           .nth(request.userData.isFirstCrawl ? 0 : 5)
@@ -35,9 +37,7 @@ const playwrightCrawler = new PlaywrightCrawler(
       }
     },
   }),
-);
-
-await playwrightCrawler.run(
+).run(
   build.requests.map(({ userData, ...rest }) => ({
     userData: {
       ...userData,
