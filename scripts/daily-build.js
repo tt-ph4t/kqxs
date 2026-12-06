@@ -418,6 +418,24 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
         numbersByRegion,
         (a) =>
           mapValues(a, (a) =>
+            a.reduce((a, b) => {
+              [...b].forEach((c) => {
+                a[c] = (a[c] ?? 0) + 1;
+              });
+
+              return a;
+            }, {}),
+          ),
+        (data) =>
+          frequencyTable({
+            name: "Số",
+            data,
+          }),
+      ),
+      pipe(
+        numbersByRegion,
+        (a) =>
+          mapValues(a, (a) =>
             pipe(
               a,
               groupBy(([a]) => a),
