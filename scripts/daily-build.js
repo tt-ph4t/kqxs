@@ -294,8 +294,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
       numbersByRegion,
       Object.values,
       flattenDeep(),
-      groupBy(identity),
-      (a) => mapValues(a, size),
+      countBy(identity),
     );
 
     content1 = json2md([
@@ -379,7 +378,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
 
           return pipe(
             a,
-            groupBy((a) => {
+            countBy((a) => {
               if (data.includes(a)) return a;
 
               return key;
@@ -389,7 +388,6 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
 
               return a;
             },
-            (a) => mapValues(a, size),
           );
         }),
       (a) =>
@@ -429,8 +427,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           mapValues(a, (a) =>
             pipe(
               a,
-              groupBy((a) => (a % 2 ? "Lẻ" : "Chẵn")),
-              (a) => mapValues(a, size),
+              countBy((a) => (a % 2 ? "Lẻ" : "Chẵn")),
             ),
           ),
         (data) =>
@@ -463,8 +460,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           mapValues(a, (a) =>
             pipe(
               a,
-              groupBy(([a]) => a),
-              (a) => mapValues(a, size),
+              countBy(([a]) => a),
             ),
           ),
         (data) =>
@@ -479,8 +475,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           mapValues(a, (a) =>
             pipe(
               a,
-              groupBy((a) => last(a)),
-              (a) => mapValues(a, size),
+              countBy((a) => last(a)),
             ),
           ),
         (data) =>
@@ -497,13 +492,12 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           return mapValues(a, (a) =>
             pipe(
               a,
-              groupBy((a) => ([...a].every((b) => b === a[0]) ? a : key)),
+              countBy((a) => ([...a].every((b) => b === a[0]) ? a : key)),
               (a) => {
                 delete a[key];
 
                 return a;
               },
-              (a) => mapValues(a, size),
             ),
           );
         },
