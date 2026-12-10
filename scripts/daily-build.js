@@ -142,10 +142,10 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
           ),
         Object.entries,
         (a) => a.sort(([a], [b]) => Number(b) - Number(a)),
-        map(([a, b]) => [
-          {
-            h2: `Tháng ${a}`,
-          },
+        flatMapDeep(([a, b], c) => [
+          `<details ${!c ? "open" : ""}>`,
+          `<summary>Tháng ${a} (${prettyNum(b.length)} ngày)</summary>`,
+          "",
           b.map(([a, b]) => [
             {
               table: {
@@ -168,6 +168,7 @@ forEachRegion(({ data, meta, dir, isNorth }) => {
               },
             },
           ]),
+          "</details>",
         ]),
       ),
     ]),

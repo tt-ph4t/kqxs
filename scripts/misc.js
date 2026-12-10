@@ -2,6 +2,7 @@ import { delay, isString, mapValues, merge, sortKeys } from "es-toolkit";
 import { castArray } from "es-toolkit/compat";
 import { flow, join, map, pipe } from "es-toolkit/fp";
 import { Duration } from "luxon";
+import { chromium } from "patchright";
 import _prettyNum from "pretty-num";
 
 const northKey = "mien-bac";
@@ -73,6 +74,7 @@ export const parseDate = (value, separator = "/") =>
 export const withDefaultPlaywrightCrawlerOptions = (options) =>
   merge(options, {
     launchContext: {
+      launcher: chromium,
       launchOptions: {
         args: ["--ignore-certificate-errors"],
       },
