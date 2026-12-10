@@ -1,4 +1,4 @@
-import { delay, isString, mapValues, merge, sortKeys } from "es-toolkit";
+import { delay, isString, mapValues, sortKeys, toMerged } from "es-toolkit";
 import { castArray } from "es-toolkit/compat";
 import { flow, join, map, pipe } from "es-toolkit/fp";
 import { Duration } from "luxon";
@@ -72,7 +72,7 @@ export const parseDate = (value, separator = "/") =>
   );
 
 export const withDefaultPlaywrightCrawlerOptions = (options) =>
-  merge(options, {
+  toMerged(options, {
     launchContext: {
       launcher: chromium,
       launchOptions: {
