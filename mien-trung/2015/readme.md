@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2015)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2015 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `91709` | `06974` |
 | Giải Đặc Biệt | `793585` | `227265` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2015 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `51337` | `23573` |
 | Giải Đặc Biệt | `695945` | `244550` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2015 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `46492` | `12790` | `26241` |
 | Giải Đặc Biệt | `000476` | `888052` | `953008` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2015 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `16970` | `81115` |
 | Giải Đặc Biệt | `443571` | `050241` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2015 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `08601` | `83371` | `88816` |
 | Giải Đặc Biệt | `615243` | `696578` | `193201` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2015 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `22285` | `80042` |
 | Giải Đặc Biệt | `521296` | `071093` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2015 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `05122` | `17523` |
 | Giải Đặc Biệt | `509942` | `171834` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2015 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `69739` | `83136` |
 | Giải Đặc Biệt | `565210` | `830548` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2015 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `24132` | `17553` |
 | Giải Đặc Biệt | `539622` | `355559` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2015 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `00266` | `15989` |
 | Giải Đặc Biệt | `039463` | `163054` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2015 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `48911` | `53368` |
 | Giải Đặc Biệt | `032324` | `269799` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2015 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `39596` | `09053` | `17326` |
 | Giải nhất | `82274` | `12738` | `21684` |
 | Giải Đặc Biệt | `872912` | `253075` | `028947` |
+
+</details>

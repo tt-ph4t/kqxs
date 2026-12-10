@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2009)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2009 (Thứ Năm) | Hà Nội  |
 | -------------------- | ------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `960` `326` `733` |
 | Giải bảy | `19` `07` `60` `99` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2009 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `723` `102` `169` |
 | Giải bảy | `57` `23` `61` `16` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2009 (Thứ Bảy) | Nam Định  |
 | -------------------- | --------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `111` `764` `127` |
 | Giải bảy | `66` `46` `44` `96` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2009 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `118` `100` `065` |
 | Giải bảy | `95` `13` `84` `37` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2009 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `594` `832` `300` |
 | Giải bảy | `38` `59` `26` `48` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2009 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `188` `946` `668` |
 | Giải bảy | `68` `15` `55` `83` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2009 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `594` `887` `065` |
 | Giải bảy | `64` `93` `73` `62` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2009 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `688` `507` `323` |
 | Giải bảy | `68` `73` `86` `40` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2009 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `595` `245` `279` |
 | Giải bảy | `26` `57` `43` `84` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2009 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `486` `426` `813` |
 | Giải bảy | `84` `83` `35` `56` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2009 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3696,7 +3717,9 @@
 | Giải sáu | `232` `203` `797` |
 | Giải bảy | `45` `90` `81` `51` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (29 ngày)</summary>
 
 | 31/1/2009 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -4016,3 +4039,5 @@
 | Giải năm | `3906` `8047` `4572` `9902` `1141` `5885` |
 | Giải sáu | `288` `926` `528` |
 | Giải bảy | `85` `12` `25` `76` |
+
+</details>

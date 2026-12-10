@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2006)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2006 (Chủ Nhật) | Thái Bình  |
 | --------------------- | ---------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `047` `889` `152` |
 | Giải bảy | `25` `42` `27` `02` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2006 (Thứ Năm) | Hà Nội  |
 | -------------------- | ------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `156` `065` `576` |
 | Giải bảy | `79` `70` `63` `71` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2006 (Thứ Ba) | Quảng Ninh  |
 | ------------------- | ----------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `203` `934` `944` |
 | Giải bảy | `80` `03` `96` `13` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2006 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `468` `962` `961` |
 | Giải bảy | `91` `93` `58` `48` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2006 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `884` `891` `551` |
 | Giải bảy | `95` `13` `74` `18` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2006 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `277` `726` `453` |
 | Giải bảy | `06` `44` `46` `00` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2006 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `502` `629` `776` |
 | Giải bảy | `94` `17` `81` `28` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2006 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `657` `128` `135` |
 | Giải bảy | `39` `15` `56` `20` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2006 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `606` `654` `216` |
 | Giải bảy | `31` `97` `70` `35` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2006 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `587` `450` `378` |
 | Giải bảy | `18` `16` `78` `21` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2006 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -3696,7 +3717,9 @@
 | Giải sáu | `316` `962` `400` |
 | Giải bảy | `87` `56` `39` `68` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (29 ngày)</summary>
 
 | 31/1/2006 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -4016,3 +4039,5 @@
 | Giải năm | `6954` `2724` `9612` `4249` `0841` `5036` |
 | Giải sáu | `669` `011` `393` |
 | Giải bảy | `55` `73` `48` `17` |
+
+</details>

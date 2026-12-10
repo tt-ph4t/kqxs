@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2016)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2016 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `64453` | `41644` | `42543` |
 | Giải Đặc Biệt | `77092` | `52583` | `89056` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2016 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `20254` | `40894` |
 | Giải Đặc Biệt | `69537` | `32747` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2016 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `38680` | `03038` | `01929` |
 | Giải Đặc Biệt | `89324` | `19764` | `98190` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2016 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `37757` | `36223` | `31616` |
 | Giải Đặc Biệt | `63465` | `87856` | `49089` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2016 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `87566` | `34232` |
 | Giải Đặc Biệt | `26973` | `20445` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2016 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `34032` | `71128` |
 | Giải Đặc Biệt | `98777` | `00119` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2016 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `52094` | `40482` |
 | Giải Đặc Biệt | `23522` | `04169` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2016 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `75749` | `38056` |
 | Giải Đặc Biệt | `95980` | `69558` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2016 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `70021` | `99450` |
 | Giải Đặc Biệt | `37300` | `92909` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2016 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `73245` | `71484` |
 | Giải Đặc Biệt | `001429` | `903041` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (29 ngày)</summary>
 
 | 29/2/2016 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -4042,7 +4063,9 @@
 | Giải nhất | `28414` | `33950` |
 | Giải Đặc Biệt | `140826` | `450064` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2016 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -4415,3 +4438,5 @@
 | Giải nhì | `56174` | `27961` |
 | Giải nhất | `96418` | `36807` |
 | Giải Đặc Biệt | `354816` | `313894` |
+
+</details>

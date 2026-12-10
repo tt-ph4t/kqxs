@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2014)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2014 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `04396` | `02811` |
 | Giải Đặc Biệt | `982583` | `323931` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (29 ngày)</summary>
 
 | 30/11/2014 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | --------------------- | -------------- | ---------------- |
@@ -724,7 +727,9 @@
 | Giải nhất | `74022` | `21588` | `37263` |
 | Giải Đặc Biệt | `402153` | `782526` | `879338` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2014 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | -------------------- | -------------- | ----------------- |
@@ -1098,7 +1103,9 @@
 | Giải nhất | `61916` | `38000` |
 | Giải Đặc Biệt | `315936` | `100012` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2014 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -1460,7 +1467,9 @@
 | Giải nhất | `60004` | `56030` |
 | Giải Đặc Biệt | `328801` | `200473` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2014 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -1834,7 +1843,9 @@
 | Giải nhất | `27600` | `75289` |
 | Giải Đặc Biệt | `863209` | `505486` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2014 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2208,7 +2219,9 @@
 | Giải nhất | `82385` | `56374` |
 | Giải Đặc Biệt | `121799` | `545152` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2014 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -2570,7 +2583,9 @@
 | Giải nhất | `67139` | `45211` |
 | Giải Đặc Biệt | `359927` | `112608` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2014 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -2944,7 +2959,9 @@
 | Giải nhất | `44879` | `23516` | `29561` |
 | Giải Đặc Biệt | `598746` | `330924` | `350280` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2014 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -3306,7 +3323,9 @@
 | Giải nhất | `19400` | `70967` |
 | Giải Đặc Biệt | `561917` | `900356` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2014 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -3680,7 +3699,9 @@
 | Giải nhất | `16477` | `73119` | `09671` |
 | Giải Đặc Biệt | `613414` | `201965` | `743153` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2014 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -4018,7 +4039,9 @@
 | Giải nhất | `45909` | `08408` | `57862` |
 | Giải Đặc Biệt | `909958` | `909423` | `467589` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2014 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -4391,3 +4414,5 @@
 | Giải nhì | `98007` | `91325` |
 | Giải nhất | `40612` | `60977` |
 | Giải Đặc Biệt | `061725` | `579379` |
+
+</details>

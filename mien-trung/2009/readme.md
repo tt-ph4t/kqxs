@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2009)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2009 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `91761` | `64729` |
 | Giải Đặc Biệt | `11722` | `39426` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2009 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `64539` | `31601` |
 | Giải Đặc Biệt | `74055` | `49792` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2009 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `20378` | `89004` | `16620` |
 | Giải Đặc Biệt | `02663` | `89733` | `20151` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2009 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `16255` | `29524` |
 | Giải Đặc Biệt | `57986` | `82177` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2009 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `06182` | `53234` | `81393` |
 | Giải Đặc Biệt | `70309` | `42293` | `37300` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2009 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `88064` | `28447` |
 | Giải Đặc Biệt | `93439` | `64976` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2009 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `06135` | `71153` |
 | Giải Đặc Biệt | `42758` | `66935` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (30 ngày)</summary>
 
 | 31/5/2009 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2944,7 +2959,9 @@
 | Giải nhất | `66435` | `70113` |
 | Giải Đặc Biệt | `97458` | `06033` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2009 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3306,7 +3323,9 @@
 | Giải nhất | `39405` | `86008` |
 | Giải Đặc Biệt | `56029` | `92025` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2009 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3680,7 +3699,9 @@
 | Giải nhất | `47045` | `84840` |
 | Giải Đặc Biệt | `98601` | `61872` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2009 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -4018,7 +4039,9 @@
 | Giải nhất | `66721` | `15750` |
 | Giải Đặc Biệt | `30223` | `11629` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (5 ngày)</summary>
 
 | 31/1/2009 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -4079,3 +4102,5 @@
 | Giải nhì | `38857` | `19700` |
 | Giải nhất | `80031` | `34717` |
 | Giải Đặc Biệt | `28675` | `38348` |
+
+</details>

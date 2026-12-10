@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2012)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2012 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `883` `289` `457` |
 | Giải bảy | `65` `14` `05` `33` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2012 (Thứ Sáu) | Hải Phòng  |
 | -------------------- | ---------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `371` `346` `761` |
 | Giải bảy | `69` `90` `89` `51` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2012 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `967` `158` `561` |
 | Giải bảy | `04` `84` `90` `61` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2012 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `237` `542` `714` |
 | Giải bảy | `22` `58` `50` `03` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2012 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `775` `306` `739` |
 | Giải bảy | `49` `73` `34` `32` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2012 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `464` `821` `261` |
 | Giải bảy | `53` `26` `29` `69` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2012 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `832` `312` `389` |
 | Giải bảy | `92` `52` `88` `97` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2012 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `255` `256` `131` |
 | Giải bảy | `93` `18` `99` `05` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2012 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `271` `872` `513` |
 | Giải bảy | `68` `86` `14` `34` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2012 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `784` `009` `211` |
 | Giải bảy | `70` `81` `71` `26` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (29 ngày)</summary>
 
 | 29/2/2012 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3707,7 +3728,9 @@
 | Giải sáu | `726` `386` `435` |
 | Giải bảy | `28` `42` `07` `39` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (27 ngày)</summary>
 
 | 31/1/2012 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -4005,3 +4028,5 @@
 | Giải năm | `9532` `1869` `5372` `1980` `0008` `0759` |
 | Giải sáu | `203` `541` `622` |
 | Giải bảy | `55` `33` `69` `83` |
+
+</details>

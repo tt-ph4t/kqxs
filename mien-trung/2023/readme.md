@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2023)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2023 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | --------------------- | -------------- | --------- | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `71307` | `99789` |
 | Giải Đặc Biệt | `331504` | `000736` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2023 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `79937` | `17658` |
 | Giải Đặc Biệt | `393193` | `951961` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2023 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `57908` | `74958` | `90208` |
 | Giải Đặc Biệt | `836329` | `331524` | `417218` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2023 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `44998` | `31109` |
 | Giải Đặc Biệt | `895519` | `886147` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2023 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `37240` | `71228` |
 | Giải Đặc Biệt | `767459` | `328093` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2023 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `02357` | `37895` | `25313` |
 | Giải Đặc Biệt | `519023` | `972105` | `266002` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2023 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `12189` | `02073` | `68534` |
 | Giải Đặc Biệt | `896120` | `379299` | `875870` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2023 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `94593` | `93683` |
 | Giải Đặc Biệt | `804205` | `241733` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2023 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | --------- | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `07203` | `12699` | `42817` |
 | Giải Đặc Biệt | `707426` | `397062` | `979467` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2023 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `58791` | `06889` |
 | Giải Đặc Biệt | `215015` | `139727` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2023 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `41271` | `32244` |
 | Giải Đặc Biệt | `174378` | `796653` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2023 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `99822` | `29024` | `62140` |
 | Giải nhất | `81227` | `54765` | `88528` |
 | Giải Đặc Biệt | `454379` | `623976` | `313644` |
+
+</details>

@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2013)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2013 (Thứ Ba) | Quảng Ninh  |
 | ------------------- | ----------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `906` `495` `561` |
 | Giải bảy | `32` `68` `33` `46` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2013 (Thứ Bảy) | Nam Định  |
 | -------------------- | --------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `800` `573` `205` |
 | Giải bảy | `74` `88` `43` `20` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2013 (Thứ Năm) | Hà Nội  |
 | -------------------- | ------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `797` `857` `778` |
 | Giải bảy | `96` `72` `91` `20` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2013 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `619` `891` `829` |
 | Giải bảy | `79` `45` `86` `96` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2013 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `596` `001` `329` |
 | Giải bảy | `66` `64` `32` `52` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2013 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `906` `904` `817` |
 | Giải bảy | `68` `66` `72` `49` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2013 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `286` `316` `777` |
 | Giải bảy | `50` `11` `88` `98` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2013 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `818` `356` `345` |
 | Giải bảy | `78` `32` `63` `62` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2013 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `512` `955` `320` |
 | Giải bảy | `36` `96` `81` `65` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2013 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `091` `071` `615` |
 | Giải bảy | `92` `07` `46` `05` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (24 ngày)</summary>
 
 | 28/2/2013 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3652,7 +3673,9 @@
 | Giải sáu | `548` `536` `932` |
 | Giải bảy | `97` `73` `61` `15` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2013 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3994,3 +4017,5 @@
 | Giải năm | `2391` `8271` `2129` `6115` `9399` `2366` |
 | Giải sáu | `107` `955` `171` |
 | Giải bảy | `56` `62` `95` `64` |
+
+</details>

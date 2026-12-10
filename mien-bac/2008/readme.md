@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2008)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2008 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `622` `911` `684` |
 | Giải bảy | `15` `87` `12` `64` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2008 (Chủ Nhật) | Thái Bình  |
 | --------------------- | ---------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `139` `656` `185` |
 | Giải bảy | `37` `80` `88` `78` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2008 (Thứ Sáu) | Hải Phòng  |
 | -------------------- | ---------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `005` `580` `922` |
 | Giải bảy | `95` `36` `31` `92` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2008 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `769` `983` `666` |
 | Giải bảy | `29` `43` `74` `88` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2008 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `378` `257` `363` |
 | Giải bảy | `85` `29` `99` `01` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2008 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `909` `884` `310` |
 | Giải bảy | `28` `96` `73` `78` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2008 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `288` `743` `339` |
 | Giải bảy | `02` `04` `66` `51` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2008 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `273` `252` `883` |
 | Giải bảy | `09` `01` `74` `67` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2008 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `891` `364` `763` |
 | Giải bảy | `60` `03` `72` `25` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2008 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `564` `565` `491` |
 | Giải bảy | `98` `67` `06` `88` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (27 ngày)</summary>
 
 | 29/2/2008 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -3685,7 +3706,9 @@
 | Giải sáu | `558` `278` `248` |
 | Giải bảy | `05` `67` `04` `20` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2008 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -4027,3 +4050,5 @@
 | Giải năm | `8817` `0227` `3787` `9979` `9781` `8001` |
 | Giải sáu | `393` `564` `807` |
 | Giải bảy | `07` `11` `17` `30` |
+
+</details>

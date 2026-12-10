@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2007)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2007 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `189` `980` `685` |
 | Giải bảy | `53` `62` `88` `19` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2007 (Thứ Sáu) | Hải Phòng  |
 | -------------------- | ---------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `233` `767` `698` |
 | Giải bảy | `67` `80` `46` `70` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2007 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `479` `633` `306` |
 | Giải bảy | `60` `86` `58` `31` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2007 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `965` `644` `271` |
 | Giải bảy | `27` `56` `04` `30` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2007 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `569` `977` `451` |
 | Giải bảy | `94` `17` `57` `83` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2007 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `291` `513` `793` |
 | Giải bảy | `36` `81` `66` `94` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2007 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `924` `551` `151` |
 | Giải bảy | `81` `10` `38` `46` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2007 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `459` `241` `172` |
 | Giải bảy | `90` `10` `95` `93` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2007 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `842` `728` `025` |
 | Giải bảy | `03` `21` `34` `41` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2007 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `431` `203` `762` |
 | Giải bảy | `85` `13` `47` `45` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (26 ngày)</summary>
 
 | 28/2/2007 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3674,7 +3695,9 @@
 | Giải sáu | `102` `135` `158` |
 | Giải bảy | `97` `34` `44` `29` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2007 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -4016,3 +4039,5 @@
 | Giải năm | `8855` `4180` `9300` `4360` `3818` `7942` |
 | Giải sáu | `175` `016` `438` |
 | Giải bảy | `64` `93` `52` `76` |
+
+</details>

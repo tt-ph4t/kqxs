@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2025)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2025 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `73321` | `65048` |
 | Giải Đặc Biệt | `540623` | `385900` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2025 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | --------------------- | -------------- | --------- | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `25541` | `16160` | `15453` |
 | Giải Đặc Biệt | `036664` | `691981` | `917890` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2025 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | -------------------- | -------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `13402` | `12850` |
 | Giải Đặc Biệt | `732606` | `960515` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2025 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `40641` | `03057` |
 | Giải Đặc Biệt | `728153` | `761937` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2025 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | --------- | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `74749` | `36478` |
 | Giải Đặc Biệt | `594246` | `820112` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2025 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `44253` | `60344` |
 | Giải Đặc Biệt | `280429` | `923352` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2025 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `12768` | `56882` | `10103` |
 | Giải Đặc Biệt | `737323` | `578817` | `372927` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2025 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `13342` | `82807` | `17869` |
 | Giải Đặc Biệt | `183290` | `672897` | `669520` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2025 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `46410` | `11827` |
 | Giải Đặc Biệt | `195227` | `677808` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2025 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `54420` | `52762` | `89854` |
 | Giải Đặc Biệt | `687823` | `347725` | `745737` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2025 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `69978` | `54108` | `36028` |
 | Giải Đặc Biệt | `039032` | `078333` | `903565` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2025 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `94674` | `71797` |
 | Giải nhất | `04787` | `22946` |
 | Giải Đặc Biệt | `430543` | `866605` |
+
+</details>

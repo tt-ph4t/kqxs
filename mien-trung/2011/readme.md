@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2011)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2011 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `57478` | `57316` | `89354` |
 | Giải Đặc Biệt | `84734` | `26704` | `14286` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2011 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `49464` | `50311` |
 | Giải Đặc Biệt | `33992` | `97436` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2011 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `73144` | `06762` | `38195` |
 | Giải Đặc Biệt | `34717` | `05621` | `40845` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2011 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `79090` | `12885` | `99853` |
 | Giải Đặc Biệt | `22560` | `48596` | `69287` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2011 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `33174` | `31352` |
 | Giải Đặc Biệt | `04143` | `35221` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2011 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `80631` | `74782` |
 | Giải Đặc Biệt | `00422` | `18206` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2011 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `36679` | `81556` |
 | Giải Đặc Biệt | `03634` | `10206` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2011 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `59780` | `12106` |
 | Giải Đặc Biệt | `92153` | `51331` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2011 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `15630` | `70426` |
 | Giải Đặc Biệt | `21167` | `02067` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2011 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `39878` | `33033` |
 | Giải Đặc Biệt | `98616` | `93156` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2011 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `82069` | `68416` |
 | Giải Đặc Biệt | `06689` | `82767` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2011 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `59834` | `23677` | `30463` |
 | Giải nhất | `35072` | `27159` | `97939` |
 | Giải Đặc Biệt | `46894` | `22694` | `17649` |
+
+</details>

@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2013)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2013 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `57856` | `79103` |
 | Giải Đặc Biệt | `977063` | `288770` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2013 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `85230` | `68792` |
 | Giải Đặc Biệt | `462173` | `711931` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2013 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `98349` | `47439` |
 | Giải Đặc Biệt | `870952` | `887083` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2013 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `07107` | `90147` |
 | Giải Đặc Biệt | `609902` | `203678` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2013 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `12136` | `95933` | `46176` |
 | Giải Đặc Biệt | `321896` | `001200` | `542832` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2013 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `86447` | `92023` |
 | Giải Đặc Biệt | `701605` | `049845` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2013 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `89458` | `78110` | `89389` |
 | Giải Đặc Biệt | `847157` | `002566` | `809740` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2013 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `93240` | `99564` |
 | Giải Đặc Biệt | `149124` | `733459` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2013 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `53174` | `19728` |
 | Giải Đặc Biệt | `264633` | `554697` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2013 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `09848` | `08368` |
 | Giải Đặc Biệt | `042867` | `005900` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2013 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `00908` | `43322` |
 | Giải Đặc Biệt | `180096` | `294538` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2013 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `96972` | `34202` |
 | Giải nhất | `46405` | `96131` |
 | Giải Đặc Biệt | `473891` | `890675` |
+
+</details>

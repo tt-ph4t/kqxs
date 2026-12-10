@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2010)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2010 (Thứ Sáu) | Hải Phòng  |
 | -------------------- | ---------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `027` `638` `059` |
 | Giải bảy | `08` `92` `03` `25` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2010 (Thứ Ba) | Quảng Ninh  |
 | ------------------- | ----------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `540` `361` `738` |
 | Giải bảy | `82` `72` `52` `02` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2010 (Chủ Nhật) | Thái Bình  |
 | --------------------- | ---------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `723` `096` `447` |
 | Giải bảy | `82` `04` `22` `79` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2010 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `156` `151` `276` |
 | Giải bảy | `32` `63` `51` `17` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2010 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `560` `769` `550` |
 | Giải bảy | `14` `54` `85` `41` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2010 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `201` `611` `688` |
 | Giải bảy | `80` `28` `72` `48` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2010 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `841` `769` `538` |
 | Giải bảy | `86` `90` `64` `24` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2010 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `903` `773` `804` |
 | Giải bảy | `53` `59` `25` `44` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2010 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `721` `300` `562` |
 | Giải bảy | `85` `48` `09` `49` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2010 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `399` `249` `302` |
 | Giải bảy | `11` `92` `20` `30` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (24 ngày)</summary>
 
 | 28/2/2010 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -3652,7 +3673,9 @@
 | Giải sáu | `768` `168` `515` |
 | Giải bảy | `90` `95` `83` `41` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2010 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -3994,3 +4017,5 @@
 | Giải năm | `2278` `3078` `3716` `3072` `3472` `6650` |
 | Giải sáu | `293` `689` `744` |
 | Giải bảy | `31` `91` `95` `33` |
+
+</details>

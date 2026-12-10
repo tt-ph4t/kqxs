@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2011)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2011 (Thứ Bảy) | Nam Định  |
 | -------------------- | --------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `119` `777` `986` |
 | Giải bảy | `00` `73` `98` `71` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2011 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `198` `398` `107` |
 | Giải bảy | `81` `48` `77` `95` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2011 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `485` `330` `576` |
 | Giải bảy | `33` `96` `48` `67` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2011 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `594` `182` `168` |
 | Giải bảy | `88` `60` `73` `52` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2011 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `607` `977` `673` |
 | Giải bảy | `58` `84` `76` `55` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2011 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `504` `779` `811` |
 | Giải bảy | `98` `21` `15` `90` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2011 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `765` `847` `125` |
 | Giải bảy | `91` `76` `22` `86` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2011 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `085` `375` `272` |
 | Giải bảy | `51` `84` `11` `10` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2011 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `150` `140` `792` |
 | Giải bảy | `00` `45` `39` `17` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2011 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `032` `986` `738` |
 | Giải bảy | `31` `62` `57` `61` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (24 ngày)</summary>
 
 | 28/2/2011 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3652,7 +3673,9 @@
 | Giải sáu | `809` `876` `534` |
 | Giải bảy | `91` `11` `62` `29` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2011 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3994,3 +4017,5 @@
 | Giải năm | `3591` `7799` `7853` `1669` `7630` `4137` |
 | Giải sáu | `205` `129` `314` |
 | Giải bảy | `09` `95` `07` `20` |
+
+</details>

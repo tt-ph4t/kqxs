@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2022)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2022 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `42478` | `60121` | `60655` |
 | Giải Đặc Biệt | `044031` | `315809` | `120545` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2022 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `15665` | `32838` |
 | Giải Đặc Biệt | `944259` | `954306` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2022 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `09190` | `79239` | `82516` |
 | Giải Đặc Biệt | `770005` | `800622` | `337479` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2022 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `05485` | `43363` | `47428` |
 | Giải Đặc Biệt | `017689` | `078520` | `854671` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2022 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `66227` | `61520` |
 | Giải Đặc Biệt | `406462` | `985387` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2022 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | --------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `74434` | `94740` |
 | Giải Đặc Biệt | `681925` | `833422` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2022 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `75472` | `19295` |
 | Giải Đặc Biệt | `644367` | `676212` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2022 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `97109` | `06820` | `46069` |
 | Giải Đặc Biệt | `801944` | `366714` | `562960` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2022 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `25032` | `74055` |
 | Giải Đặc Biệt | `549012` | `245225` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2022 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `44433` | `58195` |
 | Giải Đặc Biệt | `835822` | `553277` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2022 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `64536` | `90382` |
 | Giải Đặc Biệt | `004291` | `201533` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2022 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `73145` | `03419` | `09212` |
 | Giải nhất | `20504` | `41964` | `25521` |
 | Giải Đặc Biệt | `003756` | `202864` | `300208` |
+
+</details>

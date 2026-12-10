@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2020)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2020 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `76490` | `36800` |
 | Giải Đặc Biệt | `193744` | `442074` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2020 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `77791` | `66541` |
 | Giải Đặc Biệt | `498405` | `412894` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2020 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `71488` | `74638` | `58645` |
 | Giải Đặc Biệt | `700648` | `577172` | `380530` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2020 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `23021` | `51468` |
 | Giải Đặc Biệt | `207918` | `878007` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2020 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `71854` | `82542` | `68985` |
 | Giải Đặc Biệt | `978315` | `360412` | `528755` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2020 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `03661` | `02265` |
 | Giải Đặc Biệt | `269328` | `428917` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2020 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `97322` | `13763` |
 | Giải Đặc Biệt | `683553` | `988336` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2020 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `75339` | `28937` |
 | Giải Đặc Biệt | `051830` | `297238` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (7 ngày)</summary>
 
 | 30/4/2020 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -3042,7 +3059,9 @@
 | Giải nhất | `28762` | `83134` |
 | Giải Đặc Biệt | `544277` | `930866` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2020 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3416,7 +3435,9 @@
 | Giải nhất | `41648` | `02375` |
 | Giải Đặc Biệt | `605400` | `185095` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (29 ngày)</summary>
 
 | 29/2/2020 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3766,7 +3787,9 @@
 | Giải nhất | `89571` | `27889` | `09308` |
 | Giải Đặc Biệt | `730357` | `386618` | `954869` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2020 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -4139,3 +4162,5 @@
 | Giải nhì | `69142` | `61368` |
 | Giải nhất | `89376` | `06467` |
 | Giải Đặc Biệt | `398154` | `279765` |
+
+</details>

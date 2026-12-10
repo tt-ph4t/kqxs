@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2012)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2012 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `09415` | `38222` | `79030` |
 | Giải Đặc Biệt | `37309` | `94891` | `38626` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2012 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | -------------------- | -------------- | ----------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `27837` | `42691` | `91930` |
 | Giải Đặc Biệt | `335144` | `442425` | `74793` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2012 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `26932` | `07388` |
 | Giải Đặc Biệt | `55380` | `09312` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2012 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `36774` | `82765` | `00345` |
 | Giải Đặc Biệt | `21191` | `24213` | `67598` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2012 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `47177` | `88920` |
 | Giải Đặc Biệt | `610842` | `389098` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2012 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `62624` | `53236` |
 | Giải Đặc Biệt | `20367` | `57576` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2012 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `37596` | `76602` |
 | Giải Đặc Biệt | `86343` | `03703` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2012 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `14307` | `71221` |
 | Giải Đặc Biệt | `84719` | `26198` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2012 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `73913` | `44541` |
 | Giải Đặc Biệt | `72288` | `48328` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2012 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `54119` | `45180` | `81045` |
 | Giải Đặc Biệt | `99232` | `82916` | `77716` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (29 ngày)</summary>
 
 | 29/2/2012 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -4042,7 +4063,9 @@
 | Giải nhất | `53201` | `04337` |
 | Giải Đặc Biệt | `27318` | `38545` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2012 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -4415,3 +4438,5 @@
 | Giải nhì | `12549` | `60424` |
 | Giải nhất | `45097` | `57330` |
 | Giải Đặc Biệt | `01241` | `69659` |
+
+</details>

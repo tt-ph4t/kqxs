@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2014)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2014 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `484` `017` `820` |
 | Giải bảy | `17` `29` `86` `37` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2014 (Chủ Nhật) | Thái Bình  |
 | --------------------- | ---------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `543` `769` `804` |
 | Giải bảy | `14` `44` `20` `53` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2014 (Thứ Sáu) | Hải Phòng  |
 | -------------------- | ---------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `605` `603` `252` |
 | Giải bảy | `45` `78` `09` `61` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2014 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `431` `245` `726` |
 | Giải bảy | `89` `42` `81` `55` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2014 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `589` `526` `722` |
 | Giải bảy | `17` `11` `36` `89` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2014 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `972` `482` `432` |
 | Giải bảy | `34` `47` `35` `83` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2014 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `458` `333` `133` |
 | Giải bảy | `03` `27` `70` `57` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2014 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `792` `904` `133` |
 | Giải bảy | `80` `87` `76` `40` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2014 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `443` `705` `440` |
 | Giải bảy | `98` `30` `96` `53` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2014 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `882` `091` `022` |
 | Giải bảy | `00` `87` `07` `83` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (26 ngày)</summary>
 
 | 28/2/2014 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -3674,7 +3695,9 @@
 | Giải sáu | `739` `666` `815` |
 | Giải bảy | `22` `61` `75` `38` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (29 ngày)</summary>
 
 | 29/1/2014 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -3994,3 +4017,5 @@
 | Giải năm | `3748` `4719` `5241` `2623` `0494` `0262` |
 | Giải sáu | `414` `863` `037` |
 | Giải bảy | `59` `29` `46` `98` |
+
+</details>

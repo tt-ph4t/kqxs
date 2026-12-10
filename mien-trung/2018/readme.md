@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2018)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2018 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | -------------------- | -------------- | --------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `82710` | `81652` | `05135` |
 | Giải Đặc Biệt | `487435` | `294843` | `021075` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2018 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | -------------------- | -------------- | ----------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `34504` | `99486` | `47115` |
 | Giải Đặc Biệt | `592806` | `800850` | `646758` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2018 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------- | --------------- | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `25275` | `92908` |
 | Giải Đặc Biệt | `640228` | `155685` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2018 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `85085` | `30477` | `25112` |
 | Giải Đặc Biệt | `037301` | `933779` | `156745` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2018 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `74920` | `44372` |
 | Giải Đặc Biệt | `741741` | `878472` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2018 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `44010` | `26449` |
 | Giải Đặc Biệt | `075025` | `545732` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2018 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `88390` | `37375` |
 | Giải Đặc Biệt | `928264` | `496578` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2018 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `18333` | `47451` |
 | Giải Đặc Biệt | `126787` | `284443` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2018 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `63499` | `17480` |
 | Giải Đặc Biệt | `189393` | `463921` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2018 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `88489` | `97864` | `27469` |
 | Giải Đặc Biệt | `280325` | `862765` | `977597` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2018 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `15967` | `91718` | `26717` |
 | Giải Đặc Biệt | `211667` | `884210` | `269143` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2018 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `05337` | `12588` |
 | Giải nhất | `92986` | `77239` |
 | Giải Đặc Biệt | `652817` | `394881` |
+
+</details>

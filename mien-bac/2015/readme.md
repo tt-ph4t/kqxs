@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2015)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2015 (Thứ Năm) | Hà Nội  |
 | -------------------- | ------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `762` `205` `061` |
 | Giải bảy | `89` `56` `12` `49` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2015 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `532` `591` `705` |
 | Giải bảy | `13` `00` `45` `42` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2015 (Thứ Bảy) | Nam Định  |
 | -------------------- | --------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `987` `644` `434` |
 | Giải bảy | `78` `49` `79` `59` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2015 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `675` `379` `128` |
 | Giải bảy | `78` `75` `22` `84` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2015 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `357` `590` `230` |
 | Giải bảy | `06` `38` `26` `81` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2015 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `022` `309` `573` |
 | Giải bảy | `36` `85` `66` `01` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2015 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `808` `398` `319` |
 | Giải bảy | `62` `33` `36` `29` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2015 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `739` `740` `005` |
 | Giải bảy | `49` `61` `24` `09` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2015 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `488` `945` `809` |
 | Giải bảy | `77` `37` `12` `96` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2015 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `767` `393` `068` |
 | Giải bảy | `92` `70` `64` `43` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (24 ngày)</summary>
 
 | 28/2/2015 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3652,7 +3673,9 @@
 | Giải sáu | `307` `271` `583` |
 | Giải bảy | `04` `16` `99` `80` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2015 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3994,3 +4017,5 @@
 | Giải năm | `6691` `0895` `4220` `6617` `7820` `2554` |
 | Giải sáu | `019` `447` `832` |
 | Giải bảy | `68` `97` `49` `94` |
+
+</details>

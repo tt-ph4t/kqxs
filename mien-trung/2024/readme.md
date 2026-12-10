@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2024)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2024 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `53298` | `08230` | `94347` |
 | Giải Đặc Biệt | `303033` | `963226` | `139966` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2024 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `95513` | `07017` |
 | Giải Đặc Biệt | `721289` | `108195` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2024 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `59265` | `53720` |
 | Giải Đặc Biệt | `532702` | `109333` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2024 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `02457` | `52664` | `93132` |
 | Giải Đặc Biệt | `001858` | `928354` | `355094` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2024 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `50170` | `20295` | `97281` |
 | Giải Đặc Biệt | `586782` | `367590` | `933246` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2024 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `33060` | `13262` |
 | Giải Đặc Biệt | `881691` | `459623` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2024 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | --------- | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `26637` | `39098` | `02157` |
 | Giải Đặc Biệt | `661914` | `782998` | `687059` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2024 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `02495` | `41026` |
 | Giải Đặc Biệt | `330440` | `846835` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2024 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `56300` | `47579` |
 | Giải Đặc Biệt | `729799` | `168287` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2024 (Chủ Nhật) | Kon Tum (XSKT) | Huế (XSH) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | --------- | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `01150` | `04572` |
 | Giải Đặc Biệt | `155290` | `173882` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (29 ngày)</summary>
 
 | 29/2/2024 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -4042,7 +4063,9 @@
 | Giải nhất | `99299` | `60228` | `35387` |
 | Giải Đặc Biệt | `348464` | `185911` | `839421` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2024 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -4415,3 +4438,5 @@
 | Giải nhì | `03290` | `17928` |
 | Giải nhất | `70416` | `58333` |
 | Giải Đặc Biệt | `353596` | `545102` |
+
+</details>

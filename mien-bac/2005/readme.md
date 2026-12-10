@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Bắc (2005)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2005 (Thứ Bảy) | Nam Định  |
 | -------------------- | --------- |
@@ -343,7 +344,9 @@
 | Giải sáu | `079` `571` `926` |
 | Giải bảy | `94` `39` `35` `29` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2005 (Thứ Tư) | Bắc Ninh  |
 | ------------------- | --------- |
@@ -675,7 +678,9 @@
 | Giải sáu | `175` `713` `957` |
 | Giải bảy | `43` `19` `80` `53` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2005 (Thứ Hai) | Hà Nội  |
 | -------------------- | ------- |
@@ -1018,7 +1023,9 @@
 | Giải sáu | `729` `272` `278` |
 | Giải bảy | `12` `25` `78` `70` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2005 (Thứ Sáu) | Hải Phòng  |
 | ------------------- | ---------- |
@@ -1350,7 +1357,9 @@
 | Giải sáu | `453` `139` `445` |
 | Giải bảy | `66` `39` `96` `40` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2005 (Thứ Tư) | Bắc Ninh  |
 | ------------------ | --------- |
@@ -1693,7 +1702,9 @@
 | Giải sáu | `501` `807` `183` |
 | Giải bảy | `55` `43` `38` `12` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2005 (Chủ Nhật) | Thái Bình  |
 | -------------------- | ---------- |
@@ -2036,7 +2047,9 @@
 | Giải sáu | `626` `061` `422` |
 | Giải bảy | `81` `68` `87` `00` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2005 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -2368,7 +2381,9 @@
 | Giải sáu | `620` `234` `127` |
 | Giải bảy | `67` `00` `01` `14` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2005 (Thứ Ba) | Quảng Ninh  |
 | ------------------ | ----------- |
@@ -2711,7 +2726,9 @@
 | Giải sáu | `056` `415` `001` |
 | Giải bảy | `04` `08` `81` `38` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2005 (Thứ Bảy) | Nam Định  |
 | ------------------- | --------- |
@@ -3043,7 +3060,9 @@
 | Giải sáu | `240` `556` `250` |
 | Giải bảy | `38` `90` `07` `06` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2005 (Thứ Năm) | Hà Nội  |
 | ------------------- | ------- |
@@ -3386,7 +3405,9 @@
 | Giải sáu | `933` `840` `149` |
 | Giải bảy | `46` `25` `84` `78` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (26 ngày)</summary>
 
 | 28/2/2005 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -3674,7 +3695,9 @@
 | Giải sáu | `099` `368` `933` |
 | Giải bảy | `07` `74` `60` `63` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2005 (Thứ Hai) | Hà Nội  |
 | ------------------- | ------- |
@@ -4016,3 +4039,5 @@
 | Giải năm | `7342` `9223` `8696` `4083` `6273` `1176` |
 | Giải sáu | `694` `453` `477` |
 | Giải bảy | `09` `03` `58` `67` |
+
+</details>

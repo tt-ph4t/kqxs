@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2017)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2017 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | --------------------- | -------------- | ---------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `62063` | `62483` |
 | Giải Đặc Biệt | `721267` | `978036` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2017 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `43922` | `38101` |
 | Giải Đặc Biệt | `603228` | `857880` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2017 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `56488` | `99773` |
 | Giải Đặc Biệt | `089427` | `700857` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2017 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `56214` | `93074` |
 | Giải Đặc Biệt | `803529` | `113395` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2017 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `07243` | `68840` |
 | Giải Đặc Biệt | `224100` | `768976` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2017 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `73055` | `55097` | `98975` |
 | Giải Đặc Biệt | `022543` | `747082` | `535935` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2017 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `61211` | `64545` | `30688` |
 | Giải Đặc Biệt | `358684` | `077977` | `658194` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2017 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `04313` | `24341` |
 | Giải Đặc Biệt | `314735` | `337458` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2017 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `16755` | `03533` | `60349` |
 | Giải Đặc Biệt | `391726` | `149775` | `734681` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2017 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `18728` | `69476` |
 | Giải Đặc Biệt | `39444` | `90727` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2017 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `31178` | `62146` |
 | Giải Đặc Biệt | `94094` | `29599` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2017 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `48542` | `55132` |
 | Giải nhất | `94540` | `07285` |
 | Giải Đặc Biệt | `52655` | `73058` |
+
+</details>

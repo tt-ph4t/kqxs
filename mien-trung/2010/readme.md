@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2010)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2010 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | -------------------- | -------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `77338` | `12331` |
 | Giải Đặc Biệt | `36251` | `35291` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2010 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `02745` | `37097` |
 | Giải Đặc Biệt | `70165` | `38623` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2010 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | --------------------- | -------------- | ---------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `75561` | `28459` |
 | Giải Đặc Biệt | `46213` | `14551` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2010 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `05873` | `59519` |
 | Giải Đặc Biệt | `55720` | `64191` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2010 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `39660` | `69768` |
 | Giải Đặc Biệt | `88085` | `15797` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2010 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `17398` | `23834` | `78300` |
 | Giải Đặc Biệt | `76595` | `36328` | `97420` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2010 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `81023` | `52584` |
 | Giải Đặc Biệt | `99831` | `90152` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2010 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `16158` | `77755` | `14098` |
 | Giải Đặc Biệt | `47257` | `43659` | `23758` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2010 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `71137` | `75740` | `61013` |
 | Giải Đặc Biệt | `73881` | `29774` | `07352` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2010 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `84992` | `51592` |
 | Giải Đặc Biệt | `77565` | `66193` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2010 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `81127` | `05800` |
 | Giải Đặc Biệt | `69328` | `79834` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2010 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `61761` | `69025` |
 | Giải nhất | `25531` | `38110` |
 | Giải Đặc Biệt | `78751` | `14996` |
+
+</details>

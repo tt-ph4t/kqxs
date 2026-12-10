@@ -1,6 +1,7 @@
 # Kết quả xổ số Miền Trung (2019)
 
-## Tháng 12
+<details open>
+<summary>Tháng 12 (31 ngày)</summary>
 
 | 31/12/2019 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------- | --------------- | ----------------- |
@@ -374,7 +375,9 @@
 | Giải nhất | `25601` | `42898` |
 | Giải Đặc Biệt | `654860` | `791661` |
 
-## Tháng 11
+</details>
+<details >
+<summary>Tháng 11 (30 ngày)</summary>
 
 | 30/11/2019 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | -------------------- | --------------- | ------------------ | ---------------- |
@@ -736,7 +739,9 @@
 | Giải nhất | `65028` | `12557` |
 | Giải Đặc Biệt | `574361` | `908608` |
 
-## Tháng 10
+</details>
+<details >
+<summary>Tháng 10 (31 ngày)</summary>
 
 | 31/10/2019 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | -------------------- | ----------------- | ---------------- | ----------------- |
@@ -1110,7 +1115,9 @@
 | Giải nhất | `43825` | `07101` |
 | Giải Đặc Biệt | `003486` | `615527` |
 
-## Tháng 9
+</details>
+<details >
+<summary>Tháng 9 (30 ngày)</summary>
 
 | 30/9/2019 (Thứ Hai) | Phú Yên (XSPY) | Huế (XSH) |
 | ------------------- | -------------- | --------- |
@@ -1472,7 +1479,9 @@
 | Giải nhất | `12078` | `71703` |
 | Giải Đặc Biệt | `198133` | `725385` |
 
-## Tháng 8
+</details>
+<details >
+<summary>Tháng 8 (31 ngày)</summary>
 
 | 31/8/2019 (Thứ Bảy) | Đà Nẵng (XSDNG) | Quảng Ngãi (XSQNG) | Đắk Nông (XSDNO) |
 | ------------------- | --------------- | ------------------ | ---------------- |
@@ -1846,7 +1855,9 @@
 | Giải nhất | `66630` | `41953` | `36084` |
 | Giải Đặc Biệt | `931153` | `817353` | `590108` |
 
-## Tháng 7
+</details>
+<details >
+<summary>Tháng 7 (31 ngày)</summary>
 
 | 31/7/2019 (Thứ Tư) | Đà Nẵng (XSDNG) | Khánh Hòa (XSKH) |
 | ------------------ | --------------- | ---------------- |
@@ -2220,7 +2231,9 @@
 | Giải nhất | `23470` | `79917` |
 | Giải Đặc Biệt | `652740` | `547501` |
 
-## Tháng 6
+</details>
+<details >
+<summary>Tháng 6 (30 ngày)</summary>
 
 | 30/6/2019 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -2582,7 +2595,9 @@
 | Giải nhất | `32192` | `48002` | `21866` |
 | Giải Đặc Biệt | `592267` | `801316` | `006174` |
 
-## Tháng 5
+</details>
+<details >
+<summary>Tháng 5 (31 ngày)</summary>
 
 | 31/5/2019 (Thứ Sáu) | Gia Lai (XSGL) | Ninh Thuận (XSNT) |
 | ------------------- | -------------- | ----------------- |
@@ -2956,7 +2971,9 @@
 | Giải nhất | `93690` | `33983` |
 | Giải Đặc Biệt | `801345` | `738646` |
 
-## Tháng 4
+</details>
+<details >
+<summary>Tháng 4 (30 ngày)</summary>
 
 | 30/4/2019 (Thứ Ba) | Đắk Lắk (XSDLK) | Quảng Nam (XSQNM) |
 | ------------------ | --------------- | ----------------- |
@@ -3318,7 +3335,9 @@
 | Giải nhất | `55664` | `55478` |
 | Giải Đặc Biệt | `158150` | `990073` |
 
-## Tháng 3
+</details>
+<details >
+<summary>Tháng 3 (31 ngày)</summary>
 
 | 31/3/2019 (Chủ Nhật) | Kon Tum (XSKT) | Khánh Hòa (XSKH) |
 | -------------------- | -------------- | ---------------- |
@@ -3692,7 +3711,9 @@
 | Giải nhất | `47804` | `93152` |
 | Giải Đặc Biệt | `752417` | `598886` |
 
-## Tháng 2
+</details>
+<details >
+<summary>Tháng 2 (28 ngày)</summary>
 
 | 28/2/2019 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -4030,7 +4051,9 @@
 | Giải nhất | `30965` | `98288` |
 | Giải Đặc Biệt | `447315` | `584351` |
 
-## Tháng 1
+</details>
+<details >
+<summary>Tháng 1 (31 ngày)</summary>
 
 | 31/1/2019 (Thứ Năm) | Bình Định (XSBDI) | Quảng Trị (XSQT) | Quảng Bình (XSQB) |
 | ------------------- | ----------------- | ---------------- | ----------------- |
@@ -4403,3 +4426,5 @@
 | Giải nhì | `35892` | `16923` |
 | Giải nhất | `28447` | `21186` |
 | Giải Đặc Biệt | `757696` | `852170` |
+
+</details>
