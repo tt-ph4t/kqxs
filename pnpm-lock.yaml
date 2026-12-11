@@ -27,8 +27,8 @@ importers:
         specifier: 3.7.2
         version: 3.7.2
       patchright:
-        specifier: 1.64.3
-        version: 1.64.3
+        specifier: 1.65.2
+        version: 1.65.2
       playwright:
         specifier: 1.65.2
         version: 1.65.2
@@ -964,13 +964,13 @@ packages:
   parse5@7.3.0:
     resolution: {integrity: sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==}
 
-  patchright-core@1.64.3:
-    resolution: {integrity: sha512-AikBjQ6CcsEtk7pJGlZ7ITxIInVd0a8HWPtuGjx2Y0Ogb88sj1wqICiYFz4du6fbaLQStLNEnWCmYm5uODsEzQ==}
+  patchright-core@1.65.2:
+    resolution: {integrity: sha512-HLP23ixH2hq5QMzW/P9qDDtng2Pd9WgA7gDuVec/uMhK20dwMsmiM8Pf4WejsfxI1bXpIBE4YDGQxd+w7+z5qA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  patchright@1.64.3:
-    resolution: {integrity: sha512-DjdhKOHRMW2RcvCJJ4MW9B4Mn7dh4Tu5IAkeiYgmoMfVdG6w2klfNdw0Ci8F/jibp870EIfJhzyN14GN6jDVPg==}
+  patchright@1.65.2:
+    resolution: {integrity: sha512-sAoxxlTYKKu1ClO1uZtkEw/ki7H+VE14j5o+HHWoZI1AxY325hfR4vVohw4Tdr65EOkuTl2IFB+dB8Bqq/SuhQ==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2459,11 +2459,11 @@ snapshots:
     dependencies:
       entities: 6.0.1
 
-  patchright-core@1.64.3: {}
+  patchright-core@1.65.2: {}
 
-  patchright@1.64.3:
+  patchright@1.65.2:
     dependencies:
-      patchright-core: 1.64.3
+      patchright-core: 1.65.2
 
   path-exists@4.0.0: {}
 

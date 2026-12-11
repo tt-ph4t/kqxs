@@ -7,7 +7,7 @@
     "fast-glob": "3.3.3",
     "json2md": "2.1.0",
     "luxon": "3.7.2",
-    "patchright": "1.64.3",
+    "patchright": "1.65.2",
     "playwright": "1.65.2",
     "pretty-num": "0.6.2",
     "valibot": "1.6.0"

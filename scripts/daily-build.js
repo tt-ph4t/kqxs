@@ -98,20 +98,20 @@ await new PlaywrightCrawler(
         page,
       });
 
-      if (request.userData.isFirstCrawl) {
+      if (request.userData.paginationDepth < 3) {
         const href = await page
           .locator(build.paginationLinksSelector)
-          .nth(3)
+          .nth(2)
           .getAttribute("href");
 
-        if (href)
+        if (href) {
+          request.userData.paginationDepth++;
+
           await enqueueLinks({
             urls: [href],
-            userData: {
-              ...request.userData,
-              isFirstCrawl: false,
-            },
+            userData: request.userData,
           });
+        }
       }
     },
   }),
@@ -119,7 +119,7 @@ await new PlaywrightCrawler(
   build.requests.map(({ userData, ...rest }) => ({
     userData: {
       ...userData,
-      isFirstCrawl: true,
+      paginationDepth: 0,
     },
     ...rest,
   })),
