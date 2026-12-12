@@ -1,6 +1,6 @@
 ![](https://github.com/tt-ph4t/kqxs/actions/workflows/daily-build.yml/badge.svg "")
 
-> Cập nhật lần cuối: 11/12/2026 (Thứ Sáu)
+> Cập nhật lần cuối: 12/12/2026 (Thứ Bảy)
 
 # Tần suất
 
@@ -22,12 +22,11 @@
 | Chẵn | 107 263 lượt | 192 411 lượt | 136 000 lượt | 435 674 lượt |
 | Tổng | 213 705 lượt | 383 958 lượt | 271 692 lượt | 869 355 lượt |
 
-| 11/12/2026 (Thứ Sáu) | Miền Bắc | Miền Nam | Miền Trung | Tổng |
+| 12/12/2026 (Thứ Bảy) | Miền Bắc | Miền Nam | Miền Trung | Tổng |
 | -------------------- | -------- | -------- | ---------- | ---- |
-| 11 | 315 lượt | 220 lượt | 153 lượt | 688 lượt |
 | 12 | 339 lượt | 221 lượt | 143 lượt | 703 lượt |
 | 2026 | 3 lượt | 11 lượt | 3 lượt | 17 lượt |
-| Tổng | 657 lượt | 452 lượt | 299 lượt | 1 408 lượt |
+| Tổng | 342 lượt | 232 lượt | 146 lượt | 720 lượt |
 
 | Số  | Miền Bắc | Miền Nam | Miền Trung | Tổng |
 | --- | -------- | -------- | ---------- | ---- |
